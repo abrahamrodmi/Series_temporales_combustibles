@@ -11,12 +11,13 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, Field
+from fastapi.staticfiles import StaticFiles
 
 from combustible import CombustiblePredictor  # noqa: F401  (necesario para joblib.load)
 
 BASE = Path(__file__).parent
 MODELO = BASE / "predictor.joblib"
-
+app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
 # slug de la URL -> (columna del modelo, nombre visible)
 COMBUSTIBLES = {
     "regular": ("gasolina_regular", "Gasolina Regular"),

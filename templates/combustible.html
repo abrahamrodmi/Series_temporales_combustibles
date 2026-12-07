@@ -8,13 +8,7 @@
 <style>
   :root { --bg:#0f172a; --card:#1e293b; --txt:#f1f5f9; --mut:#94a3b8; --acc:#38bdf8; --bd:#334155; }
   * { box-sizing:border-box; }
-  body {
-  margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--txt);
-  min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px;
-  background:
-    linear-gradient(rgba(15,23,42,.75), rgba(15,23,42,.85)),
-    url("{{ url_for('static', path='fondo_main.webp') }}") center / cover no-repeat fixed;
-}
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--txt); padding:24px; }
   .wrap { max-width:860px; margin:0 auto; }
   a.volver { color:var(--acc); text-decoration:none; font-size:.9rem; }
   h1 { margin:12px 0 4px; }
