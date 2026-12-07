@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ nombre }} · Pronóstico</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --txt:#f1f5f9; --mut:#94a3b8; --acc:#38bdf8; --bd:#334155; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--txt); padding:24px; }
+  .wrap { max-width:860px; margin:0 auto; }
+  a.volver { color:var(--acc); text-decoration:none; font-size:.9rem; }
+  h1 { margin:12px 0 4px; }
+  .mut { color:var(--mut); font-size:.9rem; }
+  .card { background:var(--card); border:1px solid var(--bd); border-radius:16px; padding:20px; margin-top:16px; }
+  form { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; align-items:end; }
+  label { display:flex; flex-direction:column; gap:6px; font-size:.85rem; color:var(--mut); }
+  input { background:#0f172a; border:1px solid var(--bd); border-radius:10px; padding:10px 12px; color:var(--txt); font-size:1rem; }
+  input:focus { outline:2px solid var(--acc); border-color:transparent; }
+  button { background:var(--acc); color:#0f172a; border:0; border-radius:10px; padding:11px 16px; font-weight:700; font-size:1rem; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:wait; }
+  #error { color:#fca5a5; margin-top:12px; display:none; }
+  #resultado { display:none; }
+  #veredicto { border-radius:16px; padding:22px; text-align:center; color:#fff; }
+  #veredicto h2 { margin:0 0 6px; font-size:1.7rem; }
+  #veredicto p { margin:0; opacity:.95; }
+  .barras { display:grid; gap:8px; margin-top:16px; }
+  .barra { display:grid; grid-template-columns:80px 1fr 52px; gap:10px; align-items:center; font-size:.9rem; }
+  .pista { background:#0f172a; border-radius:999px; height:12px; overflow:hidden; }
+  .relleno { height:100%; border-radius:999px; }
+  #texto { line-height:1.55; }
+  .aviso { background:#422006; border:1px solid #92400e; color:#fcd34d; border-radius:10px; padding:10px 12px; margin-top:12px; font-size:.9rem; display:none; }
+  .chartbox { position:relative; height:340px; }
+  table { width:100%; border-collapse:collapse; font-size:.9rem; margin-top:8px; }
+  th, td { text-align:right; padding:6px 8px; border-bottom:1px solid var(--bd); }
+  th:first-child, td:first-child { text-align:left; }
+  details { margin-top:12px; }
+  summary { cursor:pointer; color:var(--mut); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="volver" href="/">← Volver</a>
+  <h1>⛽ {{ nombre }}</h1>
+  <div class="mut">Último dato diario conocido: ${{ "%.2f"|format(ultimo_precio) }} el {{ ultima_fecha }}</div>
+
+  <div class="card">
+    <form id="form">
+      <label>Precio por litro ($)
+        <input type="number" id="precio" step="0.01" min="0.01" value="{{ ultimo_precio }}" required>
+      </label>
+      <label>Fecha del precio
+        <input type="date" id="fecha" value="{{ hoy }}" required>
+      </label>
+      <label>Meses a pronosticar
+        <input type="number" id="meses" min="1" max="12" value="3" required>
+      </label>
+      <label>Umbral (%)
+        <input type="number" id="umbral" min="50" max="95" value="55" required>
+      </label>
+      <button id="btn" type="submit">Pronosticar</button>
+    </form>
+    <div id="error"></div>
+  </div>
+
+  <div id="resultado">
+    <div class="card" id="veredicto"></div>
+
+    <div class="card">
+      <strong>Probabilidades</strong>
+      <div class="barras" id="barras"></div>
+      <p id="texto"></p>
+      <div class="aviso" id="aviso"></div>
+    </div>
+
+    <div class="card">
+      <strong>Pronóstico</strong>
+      <div class="chartbox"><canvas id="grafica"></canvas></div>
+      <details>
+        <summary>Ver valores por mes</summary>
+        <table id="tabla"></table>
+      </details>
+    </div>
+  </div>
+</div>
+
+<script>
+const SLUG = "{{ slug }}";
+let chart;
+
+const $ = id => document.getElementById(id);
+const fmt = v => v == null ? "–" : "$" + Number(v).toFixed(2);
+
+$("form").addEventListener("submit", async e => {
+  e.preventDefault();
+  $("error").style.display = "none";
+  $("btn").disabled = true; $("btn").textContent = "Calculando…";
+  try {
+    const r = await fetch(`/api/${SLUG}/pronostico`, {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({
+        precio: parseFloat($("precio").value),
+        fecha: $("fecha").value,
+        meses: parseInt($("meses").value),
+        umbral: parseFloat($("umbral").value),
+      }),
+    });
+    const d = await r.json();
+    if (!r.ok) throw new Error(typeof d.detail === "string" ? d.detail : "Revisa los valores ingresados.");
+    pintar(d);
+  } catch (err) {
+    $("error").textContent = err.message; $("error").style.display = "block";
+  } finally {
+    $("btn").disabled = false; $("btn").textContent = "Pronosticar";
+  }
+});
+
+function pintar(d) {
+  $("resultado").style.display = "block";
+
+  const v = d.veredicto;
+  $("veredicto").style.background = v.hex;
+  $("veredicto").innerHTML = `<h2>${v.titulo}</h2><p>${v.detalle}</p>`;
+
+  const colores = {baja:"#16a34a", lateral:"#d97706", alza:"#dc2626"};
+  const nombres = {baja:"Baja", lateral:"Lateral", alza:"Alza"};
+  $("barras").innerHTML = Object.keys(colores).map(k => `
+    <div class="barra"><span>${nombres[k]}</span>
+      <div class="pista"><div class="relleno" style="width:${d.probabilidades[k]}%;background:${colores[k]}"></div></div>
+      <span>${d.probabilidades[k]}%</span></div>`).join("");
+
+  $("texto").textContent = d.texto;
+  $("aviso").style.display = d.advertencia ? "block" : "none";
+  $("aviso").textContent = d.advertencia || "";
+
+  const g = d.grafica;
+  const cfg = {
+    type: "line",
+    data: { labels: g.etiquetas, datasets: [
+      {label:"Histórico (mensual)", data:g.historico, borderColor:"#94a3b8", pointRadius:2, tension:.2},
+      {label:"IC 95% SARIMA (sup)", data:g.sarima_sup, borderColor:"transparent", backgroundColor:"rgba(56,189,248,.15)", pointRadius:0, fill:"+1"},
+      {label:"IC 95% SARIMA (inf)", data:g.sarima_inf, borderColor:"transparent", pointRadius:0, fill:false},
+      {label:"ARIMA", data:g.arima, borderColor:"#f59e0b", borderDash:[6,4], pointRadius:3, tension:.2},
+      {label:"SARIMA", data:g.sarima, borderColor:"#38bdf8", pointRadius:3, tension:.2},
+      {label:"Precio ingresado", data:g.precio_ingresado, borderColor:v.hex, backgroundColor:v.hex, pointRadius:8, showLine:false},
+    ]},
+    options: {
+      responsive:true, maintainAspectRatio:false, spanGaps:true,
+      interaction:{mode:"index", intersect:false},
+      plugins:{ legend:{ labels:{ color:"#cbd5e1", filter:i => !i.text.startsWith("IC 95% SARIMA (inf") } },
+                tooltip:{ callbacks:{ label:c => c.parsed.y == null ? null : `${c.dataset.label}: ${fmt(c.parsed.y)}` } } },
+      scales:{ x:{ ticks:{color:"#94a3b8", maxTicksLimit:10}, grid:{color:"#1e293b"} },
+               y:{ ticks:{color:"#94a3b8", callback:v => "$"+v}, grid:{color:"#334155"} } },
+    },
+  };
+  if (chart) chart.destroy();
+  chart = new Chart($("grafica"), cfg);
+
+  const a = d.modelos.arima, s = d.modelos.sarima;
+  $("tabla").innerHTML = `<tr><th>Mes</th><th>ARIMA</th><th>SARIMA</th><th>IC 95% SARIMA</th></tr>` +
+    a.fechas.map((f,i) => `<tr><td>${f}</td><td>${fmt(a.prediccion[i])}</td><td>${fmt(s.prediccion[i])}</td>
+      <td>${fmt(s.intervalo_confianza_95[i][0])} – ${fmt(s.intervalo_confianza_95[i][1])}</td></tr>`).join("");
+
+  $("resultado").scrollIntoView({behavior:"smooth", block:"start"});
+}
+</script>
+</body>
+</html>

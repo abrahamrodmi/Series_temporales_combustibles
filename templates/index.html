@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pronóstico de combustibles</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --txt:#f1f5f9; --mut:#94a3b8; --acc:#38bdf8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--txt);
+         min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; }
+  h1 { font-size:clamp(1.6rem,4vw,2.4rem); margin:0 0 8px; text-align:center; }
+  p.sub { color:var(--mut); margin:0 0 32px; text-align:center; max-width:520px; }
+  .botones { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; width:100%; max-width:760px; }
+  a.btn { background:var(--card); border:1px solid #334155; border-radius:16px; padding:28px 20px; text-align:center;
+          color:var(--txt); text-decoration:none; font-size:1.15rem; font-weight:600; transition:.15s; }
+  a.btn:hover { border-color:var(--acc); transform:translateY(-3px); }
+  a.btn small { display:block; color:var(--mut); font-weight:400; font-size:.85rem; margin-top:6px; }
+  footer { margin-top:32px; color:var(--mut); font-size:.8rem; max-width:560px; text-align:center; }
+</style>
+</head>
+<body>
+  <h1>⛽ Pronóstico de combustibles</h1>
+  <p class="sub">Elige el combustible, ingresa el precio y la fecha, y obtén una tendencia con ARIMA, SARIMA y HMM.</p>
+  <div class="botones">
+    {% for slug, (col, nombre) in combustibles.items() %}
+    <a class="btn" href="/{{ slug }}">{{ nombre }}<small>Ver pronóstico</small></a>
+    {% endfor %}
+  </div>
+  <footer>Datos nacionales (no por estación). Es una tendencia estadística, no asesoría financiera.</footer>
+</body>
+</html>

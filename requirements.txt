@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+jinja2
+pydantic
+joblib
+pandas
+numpy
+scipy
+statsmodels
+pmdarima
+hmmlearn
+gdown

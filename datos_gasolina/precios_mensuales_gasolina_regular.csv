@@ -1,0 +1,3895 @@
+entidad,fecha,precio
+Nacional,2017-01-01,16.0
+Nacional,2017-02-01,15.94
+Nacional,2017-03-01,15.79
+Nacional,2017-04-01,15.79
+Nacional,2017-05-01,15.69
+Nacional,2017-06-01,15.58
+Nacional,2017-07-01,15.5
+Nacional,2017-08-01,15.57
+Nacional,2017-09-01,15.79
+Nacional,2017-10-01,15.92
+Nacional,2017-11-01,16.02
+Nacional,2017-12-01,16.17
+Nacional,2018-01-01,16.71
+Nacional,2018-02-01,17.35
+Nacional,2018-03-01,17.58
+Nacional,2018-04-01,17.68
+Nacional,2018-05-01,17.84
+Nacional,2018-06-01,18.1
+Nacional,2018-07-01,18.46
+Nacional,2018-08-01,18.97
+Nacional,2018-09-01,19.23
+Nacional,2018-10-01,19.43
+Nacional,2018-11-01,19.42
+Nacional,2018-12-01,19.18
+Nacional,2019-01-01,18.87
+Nacional,2019-02-01,19.25
+Nacional,2019-03-01,19.75
+Nacional,2019-04-01,19.56
+Nacional,2019-05-01,19.48
+Nacional,2019-06-01,19.34
+Nacional,2019-07-01,19.4
+Nacional,2019-08-01,19.32
+Nacional,2019-09-01,19.37
+Nacional,2019-10-01,19.32
+Nacional,2019-11-01,19.33
+Nacional,2019-12-01,19.43
+Nacional,2020-01-01,19.53
+Nacional,2020-02-01,19.43
+Nacional,2020-03-01,17.85
+Nacional,2020-04-01,15.14
+Nacional,2020-05-01,16.26
+Nacional,2020-06-01,17.65
+Nacional,2020-07-01,18.59
+Nacional,2020-08-01,18.62
+Nacional,2020-09-01,18.55
+Nacional,2020-10-01,18.41
+Nacional,2020-11-01,17.75
+Nacional,2020-12-01,17.93
+Nacional,2021-01-01,18.93
+Nacional,2021-02-01,19.74
+Nacional,2021-03-01,20.1
+Nacional,2021-04-01,20.19
+Nacional,2021-05-01,20.25
+Nacional,2021-06-01,20.28
+Nacional,2021-07-01,20.28
+Nacional,2021-08-01,20.3
+Nacional,2021-09-01,20.22
+Nacional,2021-10-01,20.16
+Nacional,2021-11-01,20.1
+Nacional,2021-12-01,20.28
+Nacional,2022-01-01,20.66
+Nacional,2022-02-01,20.85
+Nacional,2022-03-01,21.27
+Nacional,2022-04-01,21.53
+Nacional,2022-05-01,21.64
+Nacional,2022-06-01,21.8
+Nacional,2022-07-01,21.85
+Nacional,2022-08-01,21.89
+Nacional,2022-09-01,21.74
+Nacional,2022-10-01,21.9
+Nacional,2022-11-01,21.81
+Nacional,2022-12-01,21.57
+Nacional,2023-01-01,21.77
+Nacional,2023-02-01,21.82
+Nacional,2023-03-01,21.88
+Nacional,2023-04-01,22.0
+Nacional,2023-05-01,21.97
+Nacional,2023-06-01,22.05
+Nacional,2023-07-01,22.15
+Nacional,2023-08-01,22.34
+Nacional,2023-09-01,22.4
+Nacional,2023-10-01,22.39
+Nacional,2023-11-01,22.31
+Nacional,2023-12-01,22.17
+Nacional,2024-01-01,22.31
+Nacional,2024-02-01,22.97
+Nacional,2024-03-01,23.2
+Nacional,2024-04-01,23.4
+Nacional,2024-05-01,23.53
+Nacional,2024-06-01,23.61
+Nacional,2024-07-01,23.91
+Nacional,2024-08-01,24.07
+Nacional,2024-09-01,23.98
+Nacional,2024-10-01,23.92
+Nacional,2024-11-01,23.9
+Nacional,2024-12-01,23.97
+Nacional,2025-01-01,24.27
+Nacional,2025-02-01,24.25
+Nacional,2025-03-01,23.77
+Nacional,2025-04-01,23.65
+Nacional,2025-05-01,23.58
+Nacional,2025-06-01,23.55
+Nacional,2025-07-01,23.57
+Nacional,2025-08-01,23.57
+Nacional,2025-09-01,23.59
+Nacional,2025-10-01,23.59
+Nacional,2025-11-01,23.59
+Nacional,2025-12-01,23.6
+Nacional,2026-01-01,23.58
+Nacional,2026-02-01,23.55
+Nacional,2026-03-01,23.63
+Nacional,2026-04-01,23.68
+Nacional,2026-05-01,23.67
+Nacional,2026-06-01,23.68
+Nacional,2026-07-01,23.69
+Nacional,2026-08-01,23.68
+Nacional,2026-09-01,23.68
+Nacional,2026-10-01,23.69
+Aguascalientes,2017-01-01,16.19
+Aguascalientes,2017-02-01,16.19
+Aguascalientes,2017-03-01,16.1
+Aguascalientes,2017-04-01,16.12
+Aguascalientes,2017-05-01,16.03
+Aguascalientes,2017-06-01,15.93
+Aguascalientes,2017-07-01,15.85
+Aguascalientes,2017-08-01,15.92
+Aguascalientes,2017-09-01,16.14
+Aguascalientes,2017-10-01,16.27
+Aguascalientes,2017-11-01,16.36
+Aguascalientes,2017-12-01,16.48
+Aguascalientes,2018-01-01,17.16
+Aguascalientes,2018-02-01,18.0
+Aguascalientes,2018-03-01,18.26
+Aguascalientes,2018-04-01,18.33
+Aguascalientes,2018-05-01,18.44
+Aguascalientes,2018-06-01,18.66
+Aguascalientes,2018-07-01,19.02
+Aguascalientes,2018-08-01,19.55
+Aguascalientes,2018-09-01,19.8
+Aguascalientes,2018-10-01,20.0
+Aguascalientes,2018-11-01,20.01
+Aguascalientes,2018-12-01,19.83
+Aguascalientes,2019-01-01,19.64
+Aguascalientes,2019-02-01,20.07
+Aguascalientes,2019-03-01,20.34
+Aguascalientes,2019-04-01,19.86
+Aguascalientes,2019-05-01,19.75
+Aguascalientes,2019-06-01,19.66
+Aguascalientes,2019-07-01,19.7
+Aguascalientes,2019-08-01,19.67
+Aguascalientes,2019-09-01,19.74
+Aguascalientes,2019-10-01,19.76
+Aguascalientes,2019-11-01,19.82
+Aguascalientes,2019-12-01,19.92
+Aguascalientes,2020-01-01,19.98
+Aguascalientes,2020-02-01,19.96
+Aguascalientes,2020-03-01,18.44
+Aguascalientes,2020-04-01,15.36
+Aguascalientes,2020-05-01,16.56
+Aguascalientes,2020-06-01,18.0
+Aguascalientes,2020-07-01,19.19
+Aguascalientes,2020-08-01,19.29
+Aguascalientes,2020-09-01,19.09
+Aguascalientes,2020-10-01,18.69
+Aguascalientes,2020-11-01,17.94
+Aguascalientes,2020-12-01,18.18
+Aguascalientes,2021-01-01,19.27
+Aguascalientes,2021-02-01,20.16
+Aguascalientes,2021-03-01,20.45
+Aguascalientes,2021-04-01,20.53
+Aguascalientes,2021-05-01,20.47
+Aguascalientes,2021-06-01,20.48
+Aguascalientes,2021-07-01,20.53
+Aguascalientes,2021-08-01,20.51
+Aguascalientes,2021-09-01,20.29
+Aguascalientes,2021-10-01,20.21
+Aguascalientes,2021-11-01,20.12
+Aguascalientes,2021-12-01,20.26
+Aguascalientes,2022-01-01,20.62
+Aguascalientes,2022-02-01,20.81
+Aguascalientes,2022-03-01,21.24
+Aguascalientes,2022-04-01,21.48
+Aguascalientes,2022-05-01,21.77
+Aguascalientes,2022-06-01,21.83
+Aguascalientes,2022-07-01,21.72
+Aguascalientes,2022-08-01,21.65
+Aguascalientes,2022-09-01,21.4
+Aguascalientes,2022-10-01,21.57
+Aguascalientes,2022-11-01,21.52
+Aguascalientes,2022-12-01,21.27
+Aguascalientes,2023-01-01,21.51
+Aguascalientes,2023-02-01,21.6
+Aguascalientes,2023-03-01,21.63
+Aguascalientes,2023-04-01,21.77
+Aguascalientes,2023-05-01,21.83
+Aguascalientes,2023-06-01,22.03
+Aguascalientes,2023-07-01,22.13
+Aguascalientes,2023-08-01,22.31
+Aguascalientes,2023-09-01,22.37
+Aguascalientes,2023-10-01,22.4
+Aguascalientes,2023-11-01,22.48
+Aguascalientes,2023-12-01,22.45
+Aguascalientes,2024-01-01,22.56
+Aguascalientes,2024-02-01,23.08
+Aguascalientes,2024-03-01,23.29
+Aguascalientes,2024-04-01,23.39
+Aguascalientes,2024-05-01,23.52
+Aguascalientes,2024-06-01,23.63
+Aguascalientes,2024-07-01,24.0
+Aguascalientes,2024-08-01,24.29
+Aguascalientes,2024-09-01,24.35
+Aguascalientes,2024-10-01,24.37
+Aguascalientes,2024-11-01,24.37
+Aguascalientes,2024-12-01,24.39
+Aguascalientes,2025-01-01,24.66
+Aguascalientes,2025-02-01,24.7
+Aguascalientes,2025-03-01,24.11
+Aguascalientes,2025-04-01,23.94
+Aguascalientes,2025-05-01,23.92
+Aguascalientes,2025-06-01,23.88
+Aguascalientes,2025-07-01,23.87
+Aguascalientes,2025-08-01,23.85
+Aguascalientes,2025-09-01,23.89
+Aguascalientes,2025-10-01,23.87
+Aguascalientes,2025-11-01,23.85
+Aguascalientes,2025-12-01,23.84
+Aguascalientes,2026-01-01,23.84
+Aguascalientes,2026-02-01,23.84
+Aguascalientes,2026-03-01,23.9
+Aguascalientes,2026-04-01,23.95
+Aguascalientes,2026-05-01,23.93
+Aguascalientes,2026-06-01,23.93
+Aguascalientes,2026-07-01,23.93
+Aguascalientes,2026-08-01,23.93
+Aguascalientes,2026-09-01,23.92
+Aguascalientes,2026-10-01,23.92
+Baja California,2017-01-01,16.09
+Baja California,2017-02-01,16.07
+Baja California,2017-03-01,15.85
+Baja California,2017-04-01,15.87
+Baja California,2017-05-01,15.84
+Baja California,2017-06-01,15.82
+Baja California,2017-07-01,15.76
+Baja California,2017-08-01,15.8
+Baja California,2017-09-01,15.98
+Baja California,2017-10-01,16.12
+Baja California,2017-11-01,16.27
+Baja California,2017-12-01,16.39
+Baja California,2018-01-01,16.8
+Baja California,2018-02-01,17.3
+Baja California,2018-03-01,17.53
+Baja California,2018-04-01,17.67
+Baja California,2018-05-01,17.8
+Baja California,2018-06-01,18.07
+Baja California,2018-07-01,18.49
+Baja California,2018-08-01,19.03
+Baja California,2018-09-01,19.35
+Baja California,2018-10-01,19.57
+Baja California,2018-11-01,19.62
+Baja California,2018-12-01,19.52
+Baja California,2019-01-01,18.06
+Baja California,2019-02-01,18.17
+Baja California,2019-03-01,18.56
+Baja California,2019-04-01,18.5
+Baja California,2019-05-01,18.44
+Baja California,2019-06-01,18.36
+Baja California,2019-07-01,18.34
+Baja California,2019-08-01,18.23
+Baja California,2019-09-01,18.21
+Baja California,2019-10-01,18.12
+Baja California,2019-11-01,18.06
+Baja California,2019-12-01,18.08
+Baja California,2020-01-01,18.3
+Baja California,2020-02-01,18.41
+Baja California,2020-03-01,17.26
+Baja California,2020-04-01,14.2
+Baja California,2020-05-01,15.51
+Baja California,2020-06-01,17.15
+Baja California,2020-07-01,17.92
+Baja California,2020-08-01,17.88
+Baja California,2020-09-01,17.73
+Baja California,2020-10-01,17.4
+Baja California,2020-11-01,16.43
+Baja California,2020-12-01,16.62
+Baja California,2021-01-01,17.83
+Baja California,2021-02-01,18.77
+Baja California,2021-03-01,19.08
+Baja California,2021-04-01,19.24
+Baja California,2021-05-01,19.38
+Baja California,2021-06-01,19.42
+Baja California,2021-07-01,19.44
+Baja California,2021-08-01,19.42
+Baja California,2021-09-01,19.44
+Baja California,2021-10-01,19.41
+Baja California,2021-11-01,19.34
+Baja California,2021-12-01,19.39
+Baja California,2022-01-01,19.71
+Baja California,2022-02-01,20.01
+Baja California,2022-03-01,20.49
+Baja California,2022-04-01,21.13
+Baja California,2022-05-01,21.21
+Baja California,2022-06-01,21.28
+Baja California,2022-07-01,21.17
+Baja California,2022-08-01,21.18
+Baja California,2022-09-01,21.11
+Baja California,2022-10-01,21.2
+Baja California,2022-11-01,21.09
+Baja California,2022-12-01,20.76
+Baja California,2023-01-01,20.97
+Baja California,2023-02-01,21.11
+Baja California,2023-03-01,21.2
+Baja California,2023-04-01,21.32
+Baja California,2023-05-01,21.21
+Baja California,2023-06-01,21.38
+Baja California,2023-07-01,21.41
+Baja California,2023-08-01,21.54
+Baja California,2023-09-01,21.52
+Baja California,2023-10-01,21.53
+Baja California,2023-11-01,21.47
+Baja California,2023-12-01,21.38
+Baja California,2024-01-01,21.6
+Baja California,2024-02-01,22.32
+Baja California,2024-03-01,22.74
+Baja California,2024-04-01,22.89
+Baja California,2024-05-01,22.98
+Baja California,2024-06-01,23.18
+Baja California,2024-07-01,23.39
+Baja California,2024-08-01,23.54
+Baja California,2024-09-01,23.56
+Baja California,2024-10-01,23.53
+Baja California,2024-11-01,23.51
+Baja California,2024-12-01,23.59
+Baja California,2025-01-01,23.87
+Baja California,2025-02-01,23.76
+Baja California,2025-03-01,23.37
+Baja California,2025-04-01,23.2
+Baja California,2025-05-01,23.05
+Baja California,2025-06-01,22.91
+Baja California,2025-07-01,22.88
+Baja California,2025-08-01,22.89
+Baja California,2025-09-01,22.95
+Baja California,2025-10-01,22.89
+Baja California,2025-11-01,22.86
+Baja California,2025-12-01,22.91
+Baja California,2026-01-01,23.0
+Baja California,2026-02-01,22.91
+Baja California,2026-03-01,22.94
+Baja California,2026-04-01,23.03
+Baja California,2026-05-01,22.97
+Baja California,2026-06-01,22.87
+Baja California,2026-07-01,22.87
+Baja California,2026-08-01,22.88
+Baja California,2026-09-01,22.9
+Baja California,2026-10-01,22.9
+Baja California Sur,2017-01-01,16.1
+Baja California Sur,2017-02-01,16.08
+Baja California Sur,2017-03-01,16.0
+Baja California Sur,2017-04-01,16.02
+Baja California Sur,2017-05-01,15.95
+Baja California Sur,2017-06-01,15.83
+Baja California Sur,2017-07-01,15.75
+Baja California Sur,2017-08-01,15.82
+Baja California Sur,2017-09-01,16.04
+Baja California Sur,2017-10-01,16.17
+Baja California Sur,2017-11-01,16.34
+Baja California Sur,2017-12-01,16.57
+Baja California Sur,2018-01-01,16.98
+Baja California Sur,2018-02-01,17.38
+Baja California Sur,2018-03-01,17.58
+Baja California Sur,2018-04-01,17.67
+Baja California Sur,2018-05-01,17.78
+Baja California Sur,2018-06-01,18.11
+Baja California Sur,2018-07-01,18.47
+Baja California Sur,2018-08-01,19.05
+Baja California Sur,2018-09-01,19.33
+Baja California Sur,2018-10-01,19.56
+Baja California Sur,2018-11-01,19.61
+Baja California Sur,2018-12-01,19.57
+Baja California Sur,2019-01-01,19.28
+Baja California Sur,2019-02-01,19.59
+Baja California Sur,2019-03-01,20.39
+Baja California Sur,2019-04-01,20.38
+Baja California Sur,2019-05-01,20.39
+Baja California Sur,2019-06-01,20.43
+Baja California Sur,2019-07-01,20.57
+Baja California Sur,2019-08-01,20.57
+Baja California Sur,2019-09-01,20.61
+Baja California Sur,2019-10-01,20.62
+Baja California Sur,2019-11-01,20.62
+Baja California Sur,2019-12-01,20.67
+Baja California Sur,2020-01-01,20.75
+Baja California Sur,2020-02-01,20.69
+Baja California Sur,2020-03-01,18.92
+Baja California Sur,2020-04-01,15.93
+Baja California Sur,2020-05-01,17.31
+Baja California Sur,2020-06-01,18.95
+Baja California Sur,2020-07-01,19.67
+Baja California Sur,2020-08-01,19.54
+Baja California Sur,2020-09-01,19.54
+Baja California Sur,2020-10-01,19.42
+Baja California Sur,2020-11-01,18.76
+Baja California Sur,2020-12-01,18.74
+Baja California Sur,2021-01-01,19.76
+Baja California Sur,2021-02-01,20.6
+Baja California Sur,2021-03-01,20.72
+Baja California Sur,2021-04-01,20.68
+Baja California Sur,2021-05-01,20.58
+Baja California Sur,2021-06-01,20.67
+Baja California Sur,2021-07-01,20.74
+Baja California Sur,2021-08-01,20.79
+Baja California Sur,2021-09-01,20.86
+Baja California Sur,2021-10-01,20.84
+Baja California Sur,2021-11-01,20.83
+Baja California Sur,2021-12-01,20.89
+Baja California Sur,2022-01-01,21.22
+Baja California Sur,2022-02-01,21.41
+Baja California Sur,2022-03-01,21.63
+Baja California Sur,2022-04-01,21.78
+Baja California Sur,2022-05-01,21.8
+Baja California Sur,2022-06-01,21.81
+Baja California Sur,2022-07-01,22.05
+Baja California Sur,2022-08-01,22.43
+Baja California Sur,2022-09-01,22.51
+Baja California Sur,2022-10-01,22.74
+Baja California Sur,2022-11-01,22.64
+Baja California Sur,2022-12-01,22.58
+Baja California Sur,2023-01-01,22.85
+Baja California Sur,2023-02-01,22.93
+Baja California Sur,2023-03-01,22.99
+Baja California Sur,2023-04-01,23.05
+Baja California Sur,2023-05-01,22.99
+Baja California Sur,2023-06-01,23.09
+Baja California Sur,2023-07-01,23.19
+Baja California Sur,2023-08-01,23.3
+Baja California Sur,2023-09-01,23.25
+Baja California Sur,2023-10-01,23.34
+Baja California Sur,2023-11-01,23.44
+Baja California Sur,2023-12-01,23.39
+Baja California Sur,2024-01-01,23.47
+Baja California Sur,2024-02-01,24.06
+Baja California Sur,2024-03-01,24.51
+Baja California Sur,2024-04-01,24.78
+Baja California Sur,2024-05-01,24.84
+Baja California Sur,2024-06-01,24.95
+Baja California Sur,2024-07-01,25.21
+Baja California Sur,2024-08-01,25.4
+Baja California Sur,2024-09-01,25.51
+Baja California Sur,2024-10-01,25.43
+Baja California Sur,2024-11-01,25.37
+Baja California Sur,2024-12-01,25.38
+Baja California Sur,2025-01-01,25.43
+Baja California Sur,2025-02-01,25.28
+Baja California Sur,2025-03-01,24.47
+Baja California Sur,2025-04-01,24.28
+Baja California Sur,2025-05-01,24.17
+Baja California Sur,2025-06-01,24.07
+Baja California Sur,2025-07-01,24.06
+Baja California Sur,2025-08-01,24.05
+Baja California Sur,2025-09-01,24.05
+Baja California Sur,2025-10-01,24.04
+Baja California Sur,2025-11-01,24.09
+Baja California Sur,2025-12-01,24.2
+Baja California Sur,2026-01-01,24.21
+Baja California Sur,2026-02-01,24.2
+Baja California Sur,2026-03-01,24.27
+Baja California Sur,2026-04-01,24.29
+Baja California Sur,2026-05-01,24.26
+Baja California Sur,2026-06-01,24.32
+Baja California Sur,2026-07-01,24.34
+Baja California Sur,2026-08-01,24.38
+Baja California Sur,2026-09-01,24.42
+Baja California Sur,2026-10-01,24.42
+Campeche,2017-01-01,15.67
+Campeche,2017-02-01,15.65
+Campeche,2017-03-01,15.56
+Campeche,2017-04-01,15.58
+Campeche,2017-05-01,15.49
+Campeche,2017-06-01,15.4
+Campeche,2017-07-01,15.32
+Campeche,2017-08-01,15.38
+Campeche,2017-09-01,15.6
+Campeche,2017-10-01,15.72
+Campeche,2017-11-01,15.81
+Campeche,2017-12-01,16.0
+Campeche,2018-01-01,16.64
+Campeche,2018-02-01,17.24
+Campeche,2018-03-01,17.43
+Campeche,2018-04-01,17.52
+Campeche,2018-05-01,17.69
+Campeche,2018-06-01,17.98
+Campeche,2018-07-01,18.39
+Campeche,2018-08-01,19.0
+Campeche,2018-09-01,19.24
+Campeche,2018-10-01,19.43
+Campeche,2018-11-01,19.4
+Campeche,2018-12-01,19.39
+Campeche,2019-01-01,19.19
+Campeche,2019-02-01,19.44
+Campeche,2019-03-01,19.91
+Campeche,2019-04-01,19.75
+Campeche,2019-05-01,19.68
+Campeche,2019-06-01,19.67
+Campeche,2019-07-01,19.61
+Campeche,2019-08-01,19.61
+Campeche,2019-09-01,19.68
+Campeche,2019-10-01,19.56
+Campeche,2019-11-01,19.5
+Campeche,2019-12-01,19.62
+Campeche,2020-01-01,19.71
+Campeche,2020-02-01,19.6
+Campeche,2020-03-01,18.6
+Campeche,2020-04-01,16.01
+Campeche,2020-05-01,16.69
+Campeche,2020-06-01,18.24
+Campeche,2020-07-01,19.34
+Campeche,2020-08-01,19.41
+Campeche,2020-09-01,19.32
+Campeche,2020-10-01,19.22
+Campeche,2020-11-01,18.84
+Campeche,2020-12-01,18.88
+Campeche,2021-01-01,19.82
+Campeche,2021-02-01,20.69
+Campeche,2021-03-01,21.04
+Campeche,2021-04-01,21.08
+Campeche,2021-05-01,21.07
+Campeche,2021-06-01,21.11
+Campeche,2021-07-01,21.28
+Campeche,2021-08-01,21.39
+Campeche,2021-09-01,21.49
+Campeche,2021-10-01,21.61
+Campeche,2021-11-01,21.63
+Campeche,2021-12-01,21.7
+Campeche,2022-01-01,21.91
+Campeche,2022-02-01,22.21
+Campeche,2022-03-01,22.56
+Campeche,2022-04-01,22.64
+Campeche,2022-05-01,22.66
+Campeche,2022-06-01,22.7
+Campeche,2022-07-01,22.81
+Campeche,2022-08-01,22.91
+Campeche,2022-09-01,23.04
+Campeche,2022-10-01,23.23
+Campeche,2022-11-01,23.31
+Campeche,2022-12-01,23.28
+Campeche,2023-01-01,23.16
+Campeche,2023-02-01,23.06
+Campeche,2023-03-01,23.01
+Campeche,2023-04-01,23.01
+Campeche,2023-05-01,22.97
+Campeche,2023-06-01,22.92
+Campeche,2023-07-01,22.95
+Campeche,2023-08-01,23.09
+Campeche,2023-09-01,23.24
+Campeche,2023-10-01,23.3
+Campeche,2023-11-01,23.28
+Campeche,2023-12-01,23.16
+Campeche,2024-01-01,23.16
+Campeche,2024-02-01,23.42
+Campeche,2024-03-01,23.66
+Campeche,2024-04-01,23.95
+Campeche,2024-05-01,24.12
+Campeche,2024-06-01,24.16
+Campeche,2024-07-01,24.34
+Campeche,2024-08-01,24.49
+Campeche,2024-09-01,24.54
+Campeche,2024-10-01,24.55
+Campeche,2024-11-01,24.49
+Campeche,2024-12-01,24.5
+Campeche,2025-01-01,24.68
+Campeche,2025-02-01,24.67
+Campeche,2025-03-01,24.05
+Campeche,2025-04-01,23.99
+Campeche,2025-05-01,23.95
+Campeche,2025-06-01,23.96
+Campeche,2025-07-01,24.0
+Campeche,2025-08-01,23.99
+Campeche,2025-09-01,23.98
+Campeche,2025-10-01,23.97
+Campeche,2025-11-01,23.96
+Campeche,2025-12-01,23.97
+Campeche,2026-01-01,23.98
+Campeche,2026-02-01,24.0
+Campeche,2026-03-01,23.99
+Campeche,2026-04-01,23.99
+Campeche,2026-05-01,23.97
+Campeche,2026-06-01,23.97
+Campeche,2026-07-01,24.0
+Campeche,2026-08-01,24.03
+Campeche,2026-09-01,24.03
+Campeche,2026-10-01,24.04
+Chiapas,2017-01-01,15.86
+Chiapas,2017-02-01,15.85
+Chiapas,2017-03-01,15.76
+Chiapas,2017-04-01,15.78
+Chiapas,2017-05-01,15.69
+Chiapas,2017-06-01,15.59
+Chiapas,2017-07-01,15.51
+Chiapas,2017-08-01,15.58
+Chiapas,2017-09-01,15.81
+Chiapas,2017-10-01,15.93
+Chiapas,2017-11-01,16.01
+Chiapas,2017-12-01,16.16
+Chiapas,2018-01-01,16.66
+Chiapas,2018-02-01,17.17
+Chiapas,2018-03-01,17.36
+Chiapas,2018-04-01,17.48
+Chiapas,2018-05-01,17.65
+Chiapas,2018-06-01,17.88
+Chiapas,2018-07-01,18.3
+Chiapas,2018-08-01,18.87
+Chiapas,2018-09-01,19.09
+Chiapas,2018-10-01,19.22
+Chiapas,2018-11-01,19.21
+Chiapas,2018-12-01,18.98
+Chiapas,2019-01-01,18.57
+Chiapas,2019-02-01,18.92
+Chiapas,2019-03-01,19.63
+Chiapas,2019-04-01,19.51
+Chiapas,2019-05-01,19.31
+Chiapas,2019-06-01,19.12
+Chiapas,2019-07-01,19.21
+Chiapas,2019-08-01,19.19
+Chiapas,2019-09-01,19.26
+Chiapas,2019-10-01,19.24
+Chiapas,2019-11-01,19.21
+Chiapas,2019-12-01,19.27
+Chiapas,2020-01-01,19.31
+Chiapas,2020-02-01,19.18
+Chiapas,2020-03-01,17.84
+Chiapas,2020-04-01,15.28
+Chiapas,2020-05-01,16.18
+Chiapas,2020-06-01,17.57
+Chiapas,2020-07-01,18.64
+Chiapas,2020-08-01,18.65
+Chiapas,2020-09-01,18.76
+Chiapas,2020-10-01,18.74
+Chiapas,2020-11-01,18.35
+Chiapas,2020-12-01,18.43
+Chiapas,2021-01-01,19.07
+Chiapas,2021-02-01,19.75
+Chiapas,2021-03-01,20.04
+Chiapas,2021-04-01,20.18
+Chiapas,2021-05-01,20.29
+Chiapas,2021-06-01,20.31
+Chiapas,2021-07-01,20.39
+Chiapas,2021-08-01,20.52
+Chiapas,2021-09-01,20.54
+Chiapas,2021-10-01,20.59
+Chiapas,2021-11-01,20.59
+Chiapas,2021-12-01,20.72
+Chiapas,2022-01-01,20.92
+Chiapas,2022-02-01,20.99
+Chiapas,2022-03-01,21.2
+Chiapas,2022-04-01,21.36
+Chiapas,2022-05-01,21.43
+Chiapas,2022-06-01,21.52
+Chiapas,2022-07-01,21.65
+Chiapas,2022-08-01,21.73
+Chiapas,2022-09-01,21.79
+Chiapas,2022-10-01,21.92
+Chiapas,2022-11-01,21.92
+Chiapas,2022-12-01,21.81
+Chiapas,2023-01-01,21.89
+Chiapas,2023-02-01,21.9
+Chiapas,2023-03-01,21.84
+Chiapas,2023-04-01,21.9
+Chiapas,2023-05-01,21.93
+Chiapas,2023-06-01,21.99
+Chiapas,2023-07-01,22.01
+Chiapas,2023-08-01,22.12
+Chiapas,2023-09-01,22.18
+Chiapas,2023-10-01,22.29
+Chiapas,2023-11-01,22.36
+Chiapas,2023-12-01,22.31
+Chiapas,2024-01-01,22.39
+Chiapas,2024-02-01,23.0
+Chiapas,2024-03-01,23.21
+Chiapas,2024-04-01,23.3
+Chiapas,2024-05-01,23.38
+Chiapas,2024-06-01,23.82
+Chiapas,2024-07-01,23.99
+Chiapas,2024-08-01,24.08
+Chiapas,2024-09-01,24.01
+Chiapas,2024-10-01,24.0
+Chiapas,2024-11-01,24.08
+Chiapas,2024-12-01,24.13
+Chiapas,2025-01-01,24.28
+Chiapas,2025-02-01,24.22
+Chiapas,2025-03-01,23.9
+Chiapas,2025-04-01,23.77
+Chiapas,2025-05-01,23.72
+Chiapas,2025-06-01,23.72
+Chiapas,2025-07-01,23.73
+Chiapas,2025-08-01,23.73
+Chiapas,2025-09-01,23.75
+Chiapas,2025-10-01,23.74
+Chiapas,2025-11-01,23.73
+Chiapas,2025-12-01,23.74
+Chiapas,2026-01-01,23.73
+Chiapas,2026-02-01,23.73
+Chiapas,2026-03-01,23.74
+Chiapas,2026-04-01,23.77
+Chiapas,2026-05-01,23.77
+Chiapas,2026-06-01,23.79
+Chiapas,2026-07-01,23.79
+Chiapas,2026-08-01,23.78
+Chiapas,2026-09-01,23.77
+Chiapas,2026-10-01,23.76
+Chihuahua,2017-01-01,15.99
+Chihuahua,2017-02-01,14.79
+Chihuahua,2017-03-01,14.76
+Chihuahua,2017-04-01,14.74
+Chihuahua,2017-05-01,14.67
+Chihuahua,2017-06-01,14.61
+Chihuahua,2017-07-01,14.57
+Chihuahua,2017-08-01,14.6
+Chihuahua,2017-09-01,14.84
+Chihuahua,2017-10-01,15.0
+Chihuahua,2017-11-01,15.13
+Chihuahua,2017-12-01,15.31
+Chihuahua,2018-01-01,15.8
+Chihuahua,2018-02-01,16.38
+Chihuahua,2018-03-01,16.55
+Chihuahua,2018-04-01,16.58
+Chihuahua,2018-05-01,16.58
+Chihuahua,2018-06-01,16.77
+Chihuahua,2018-07-01,17.14
+Chihuahua,2018-08-01,17.68
+Chihuahua,2018-09-01,17.98
+Chihuahua,2018-10-01,18.17
+Chihuahua,2018-11-01,18.08
+Chihuahua,2018-12-01,17.68
+Chihuahua,2019-01-01,16.89
+Chihuahua,2019-02-01,17.35
+Chihuahua,2019-03-01,17.87
+Chihuahua,2019-04-01,17.67
+Chihuahua,2019-05-01,17.51
+Chihuahua,2019-06-01,17.35
+Chihuahua,2019-07-01,17.41
+Chihuahua,2019-08-01,17.21
+Chihuahua,2019-09-01,17.36
+Chihuahua,2019-10-01,17.29
+Chihuahua,2019-11-01,17.22
+Chihuahua,2019-12-01,17.4
+Chihuahua,2020-01-01,17.54
+Chihuahua,2020-02-01,17.33
+Chihuahua,2020-03-01,15.61
+Chihuahua,2020-04-01,13.5
+Chihuahua,2020-05-01,14.37
+Chihuahua,2020-06-01,15.78
+Chihuahua,2020-07-01,16.59
+Chihuahua,2020-08-01,16.65
+Chihuahua,2020-09-01,16.65
+Chihuahua,2020-10-01,16.57
+Chihuahua,2020-11-01,15.92
+Chihuahua,2020-12-01,16.25
+Chihuahua,2021-01-01,17.37
+Chihuahua,2021-02-01,18.19
+Chihuahua,2021-03-01,18.45
+Chihuahua,2021-04-01,18.52
+Chihuahua,2021-05-01,18.6
+Chihuahua,2021-06-01,18.55
+Chihuahua,2021-07-01,18.42
+Chihuahua,2021-08-01,18.46
+Chihuahua,2021-09-01,18.39
+Chihuahua,2021-10-01,18.47
+Chihuahua,2021-11-01,18.41
+Chihuahua,2021-12-01,18.58
+Chihuahua,2022-01-01,19.06
+Chihuahua,2022-02-01,19.4
+Chihuahua,2022-03-01,19.8
+Chihuahua,2022-04-01,20.33
+Chihuahua,2022-05-01,20.41
+Chihuahua,2022-06-01,20.56
+Chihuahua,2022-07-01,20.7
+Chihuahua,2022-08-01,20.54
+Chihuahua,2022-09-01,20.11
+Chihuahua,2022-10-01,20.32
+Chihuahua,2022-11-01,19.97
+Chihuahua,2022-12-01,19.77
+Chihuahua,2023-01-01,20.13
+Chihuahua,2023-02-01,20.09
+Chihuahua,2023-03-01,20.0
+Chihuahua,2023-04-01,20.15
+Chihuahua,2023-05-01,20.21
+Chihuahua,2023-06-01,20.34
+Chihuahua,2023-07-01,20.42
+Chihuahua,2023-08-01,20.82
+Chihuahua,2023-09-01,21.0
+Chihuahua,2023-10-01,20.86
+Chihuahua,2023-11-01,20.63
+Chihuahua,2023-12-01,20.35
+Chihuahua,2024-01-01,20.34
+Chihuahua,2024-02-01,21.1
+Chihuahua,2024-03-01,21.32
+Chihuahua,2024-04-01,21.51
+Chihuahua,2024-05-01,21.5
+Chihuahua,2024-06-01,21.44
+Chihuahua,2024-07-01,21.93
+Chihuahua,2024-08-01,21.99
+Chihuahua,2024-09-01,21.71
+Chihuahua,2024-10-01,21.56
+Chihuahua,2024-11-01,21.65
+Chihuahua,2024-12-01,21.61
+Chihuahua,2025-01-01,22.34
+Chihuahua,2025-02-01,22.49
+Chihuahua,2025-03-01,22.25
+Chihuahua,2025-04-01,22.23
+Chihuahua,2025-05-01,22.21
+Chihuahua,2025-06-01,22.19
+Chihuahua,2025-07-01,22.32
+Chihuahua,2025-08-01,22.28
+Chihuahua,2025-09-01,22.23
+Chihuahua,2025-10-01,22.22
+Chihuahua,2025-11-01,22.23
+Chihuahua,2025-12-01,22.22
+Chihuahua,2026-01-01,22.22
+Chihuahua,2026-02-01,22.27
+Chihuahua,2026-03-01,22.42
+Chihuahua,2026-04-01,22.44
+Chihuahua,2026-05-01,22.36
+Chihuahua,2026-06-01,22.4
+Chihuahua,2026-07-01,22.41
+Chihuahua,2026-08-01,22.42
+Chihuahua,2026-09-01,22.42
+Chihuahua,2026-10-01,22.46
+Ciudad de México,2017-01-01,16.32
+Ciudad de México,2017-02-01,16.3
+Ciudad de México,2017-03-01,16.21
+Ciudad de México,2017-04-01,16.2
+Ciudad de México,2017-05-01,16.08
+Ciudad de México,2017-06-01,15.95
+Ciudad de México,2017-07-01,15.86
+Ciudad de México,2017-08-01,15.92
+Ciudad de México,2017-09-01,16.14
+Ciudad de México,2017-10-01,16.26
+Ciudad de México,2017-11-01,16.35
+Ciudad de México,2017-12-01,16.45
+Ciudad de México,2018-01-01,17.06
+Ciudad de México,2018-02-01,17.85
+Ciudad de México,2018-03-01,18.11
+Ciudad de México,2018-04-01,18.21
+Ciudad de México,2018-05-01,18.45
+Ciudad de México,2018-06-01,18.79
+Ciudad de México,2018-07-01,19.01
+Ciudad de México,2018-08-01,19.34
+Ciudad de México,2018-09-01,19.6
+Ciudad de México,2018-10-01,19.86
+Ciudad de México,2018-11-01,19.91
+Ciudad de México,2018-12-01,19.79
+Ciudad de México,2019-01-01,19.65
+Ciudad de México,2019-02-01,19.96
+Ciudad de México,2019-03-01,20.52
+Ciudad de México,2019-04-01,20.49
+Ciudad de México,2019-05-01,20.52
+Ciudad de México,2019-06-01,20.4
+Ciudad de México,2019-07-01,20.47
+Ciudad de México,2019-08-01,20.33
+Ciudad de México,2019-09-01,20.32
+Ciudad de México,2019-10-01,20.26
+Ciudad de México,2019-11-01,20.3
+Ciudad de México,2019-12-01,20.45
+Ciudad de México,2020-01-01,20.6
+Ciudad de México,2020-02-01,20.46
+Ciudad de México,2020-03-01,18.86
+Ciudad de México,2020-04-01,15.56
+Ciudad de México,2020-05-01,16.84
+Ciudad de México,2020-06-01,18.24
+Ciudad de México,2020-07-01,19.26
+Ciudad de México,2020-08-01,19.26
+Ciudad de México,2020-09-01,19.08
+Ciudad de México,2020-10-01,18.93
+Ciudad de México,2020-11-01,18.15
+Ciudad de México,2020-12-01,18.36
+Ciudad de México,2021-01-01,19.52
+Ciudad de México,2021-02-01,20.51
+Ciudad de México,2021-03-01,20.93
+Ciudad de México,2021-04-01,20.87
+Ciudad de México,2021-05-01,20.93
+Ciudad de México,2021-06-01,20.95
+Ciudad de México,2021-07-01,20.86
+Ciudad de México,2021-08-01,20.82
+Ciudad de México,2021-09-01,20.71
+Ciudad de México,2021-10-01,20.6
+Ciudad de México,2021-11-01,20.65
+Ciudad de México,2021-12-01,21.07
+Ciudad de México,2022-01-01,21.4
+Ciudad de México,2022-02-01,21.54
+Ciudad de México,2022-03-01,22.1
+Ciudad de México,2022-04-01,22.17
+Ciudad de México,2022-05-01,22.38
+Ciudad de México,2022-06-01,22.66
+Ciudad de México,2022-07-01,22.67
+Ciudad de México,2022-08-01,22.67
+Ciudad de México,2022-09-01,22.35
+Ciudad de México,2022-10-01,22.5
+Ciudad de México,2022-11-01,22.34
+Ciudad de México,2022-12-01,22.14
+Ciudad de México,2023-01-01,22.32
+Ciudad de México,2023-02-01,22.36
+Ciudad de México,2023-03-01,22.55
+Ciudad de México,2023-04-01,22.76
+Ciudad de México,2023-05-01,22.66
+Ciudad de México,2023-06-01,22.68
+Ciudad de México,2023-07-01,22.68
+Ciudad de México,2023-08-01,22.74
+Ciudad de México,2023-09-01,22.93
+Ciudad de México,2023-10-01,22.92
+Ciudad de México,2023-11-01,22.81
+Ciudad de México,2023-12-01,22.66
+Ciudad de México,2024-01-01,22.68
+Ciudad de México,2024-02-01,23.1
+Ciudad de México,2024-03-01,23.22
+Ciudad de México,2024-04-01,23.51
+Ciudad de México,2024-05-01,23.84
+Ciudad de México,2024-06-01,23.89
+Ciudad de México,2024-07-01,24.08
+Ciudad de México,2024-08-01,24.2
+Ciudad de México,2024-09-01,23.99
+Ciudad de México,2024-10-01,23.97
+Ciudad de México,2024-11-01,23.9
+Ciudad de México,2024-12-01,24.01
+Ciudad de México,2025-01-01,24.37
+Ciudad de México,2025-02-01,24.28
+Ciudad de México,2025-03-01,23.86
+Ciudad de México,2025-04-01,23.83
+Ciudad de México,2025-05-01,23.8
+Ciudad de México,2025-06-01,23.79
+Ciudad de México,2025-07-01,23.78
+Ciudad de México,2025-08-01,23.77
+Ciudad de México,2025-09-01,23.77
+Ciudad de México,2025-10-01,23.78
+Ciudad de México,2025-11-01,23.77
+Ciudad de México,2025-12-01,23.77
+Ciudad de México,2026-01-01,23.75
+Ciudad de México,2026-02-01,23.73
+Ciudad de México,2026-03-01,23.77
+Ciudad de México,2026-04-01,23.8
+Ciudad de México,2026-05-01,23.81
+Ciudad de México,2026-06-01,23.82
+Ciudad de México,2026-07-01,23.82
+Ciudad de México,2026-08-01,23.81
+Ciudad de México,2026-09-01,23.81
+Ciudad de México,2026-10-01,23.84
+Coahuila de Zaragoza,2017-01-01,15.79
+Coahuila de Zaragoza,2017-02-01,15.86
+Coahuila de Zaragoza,2017-03-01,15.71
+Coahuila de Zaragoza,2017-04-01,15.63
+Coahuila de Zaragoza,2017-05-01,15.5
+Coahuila de Zaragoza,2017-06-01,15.42
+Coahuila de Zaragoza,2017-07-01,15.37
+Coahuila de Zaragoza,2017-08-01,15.46
+Coahuila de Zaragoza,2017-09-01,15.67
+Coahuila de Zaragoza,2017-10-01,15.84
+Coahuila de Zaragoza,2017-11-01,15.97
+Coahuila de Zaragoza,2017-12-01,16.15
+Coahuila de Zaragoza,2018-01-01,16.69
+Coahuila de Zaragoza,2018-02-01,17.38
+Coahuila de Zaragoza,2018-03-01,17.6
+Coahuila de Zaragoza,2018-04-01,17.71
+Coahuila de Zaragoza,2018-05-01,17.82
+Coahuila de Zaragoza,2018-06-01,18.09
+Coahuila de Zaragoza,2018-07-01,18.45
+Coahuila de Zaragoza,2018-08-01,18.97
+Coahuila de Zaragoza,2018-09-01,19.27
+Coahuila de Zaragoza,2018-10-01,19.49
+Coahuila de Zaragoza,2018-11-01,19.47
+Coahuila de Zaragoza,2018-12-01,19.2
+Coahuila de Zaragoza,2019-01-01,18.92
+Coahuila de Zaragoza,2019-02-01,19.21
+Coahuila de Zaragoza,2019-03-01,19.69
+Coahuila de Zaragoza,2019-04-01,19.4
+Coahuila de Zaragoza,2019-05-01,19.26
+Coahuila de Zaragoza,2019-06-01,19.12
+Coahuila de Zaragoza,2019-07-01,19.2
+Coahuila de Zaragoza,2019-08-01,19.12
+Coahuila de Zaragoza,2019-09-01,19.2
+Coahuila de Zaragoza,2019-10-01,19.21
+Coahuila de Zaragoza,2019-11-01,19.3
+Coahuila de Zaragoza,2019-12-01,19.43
+Coahuila de Zaragoza,2020-01-01,19.51
+Coahuila de Zaragoza,2020-02-01,19.39
+Coahuila de Zaragoza,2020-03-01,17.71
+Coahuila de Zaragoza,2020-04-01,15.17
+Coahuila de Zaragoza,2020-05-01,15.8
+Coahuila de Zaragoza,2020-06-01,16.93
+Coahuila de Zaragoza,2020-07-01,17.83
+Coahuila de Zaragoza,2020-08-01,18.06
+Coahuila de Zaragoza,2020-09-01,18.14
+Coahuila de Zaragoza,2020-10-01,18.06
+Coahuila de Zaragoza,2020-11-01,17.54
+Coahuila de Zaragoza,2020-12-01,17.51
+Coahuila de Zaragoza,2021-01-01,18.28
+Coahuila de Zaragoza,2021-02-01,19.12
+Coahuila de Zaragoza,2021-03-01,19.83
+Coahuila de Zaragoza,2021-04-01,20.08
+Coahuila de Zaragoza,2021-05-01,20.09
+Coahuila de Zaragoza,2021-06-01,20.09
+Coahuila de Zaragoza,2021-07-01,20.13
+Coahuila de Zaragoza,2021-08-01,20.11
+Coahuila de Zaragoza,2021-09-01,20.04
+Coahuila de Zaragoza,2021-10-01,20.1
+Coahuila de Zaragoza,2021-11-01,19.98
+Coahuila de Zaragoza,2021-12-01,20.09
+Coahuila de Zaragoza,2022-01-01,20.38
+Coahuila de Zaragoza,2022-02-01,20.51
+Coahuila de Zaragoza,2022-03-01,21.22
+Coahuila de Zaragoza,2022-04-01,21.68
+Coahuila de Zaragoza,2022-05-01,21.9
+Coahuila de Zaragoza,2022-06-01,22.1
+Coahuila de Zaragoza,2022-07-01,22.06
+Coahuila de Zaragoza,2022-08-01,22.06
+Coahuila de Zaragoza,2022-09-01,21.61
+Coahuila de Zaragoza,2022-10-01,21.66
+Coahuila de Zaragoza,2022-11-01,21.65
+Coahuila de Zaragoza,2022-12-01,21.11
+Coahuila de Zaragoza,2023-01-01,21.18
+Coahuila de Zaragoza,2023-02-01,21.15
+Coahuila de Zaragoza,2023-03-01,21.32
+Coahuila de Zaragoza,2023-04-01,21.58
+Coahuila de Zaragoza,2023-05-01,21.61
+Coahuila de Zaragoza,2023-06-01,21.79
+Coahuila de Zaragoza,2023-07-01,22.02
+Coahuila de Zaragoza,2023-08-01,22.42
+Coahuila de Zaragoza,2023-09-01,22.52
+Coahuila de Zaragoza,2023-10-01,22.4
+Coahuila de Zaragoza,2023-11-01,22.31
+Coahuila de Zaragoza,2023-12-01,22.17
+Coahuila de Zaragoza,2024-01-01,22.05
+Coahuila de Zaragoza,2024-02-01,22.42
+Coahuila de Zaragoza,2024-03-01,22.68
+Coahuila de Zaragoza,2024-04-01,22.91
+Coahuila de Zaragoza,2024-05-01,23.17
+Coahuila de Zaragoza,2024-06-01,23.32
+Coahuila de Zaragoza,2024-07-01,23.66
+Coahuila de Zaragoza,2024-08-01,23.84
+Coahuila de Zaragoza,2024-09-01,23.8
+Coahuila de Zaragoza,2024-10-01,23.66
+Coahuila de Zaragoza,2024-11-01,23.75
+Coahuila de Zaragoza,2024-12-01,24.02
+Coahuila de Zaragoza,2025-01-01,24.38
+Coahuila de Zaragoza,2025-02-01,24.32
+Coahuila de Zaragoza,2025-03-01,23.72
+Coahuila de Zaragoza,2025-04-01,23.64
+Coahuila de Zaragoza,2025-05-01,23.58
+Coahuila de Zaragoza,2025-06-01,23.49
+Coahuila de Zaragoza,2025-07-01,23.51
+Coahuila de Zaragoza,2025-08-01,23.59
+Coahuila de Zaragoza,2025-09-01,23.61
+Coahuila de Zaragoza,2025-10-01,23.65
+Coahuila de Zaragoza,2025-11-01,23.62
+Coahuila de Zaragoza,2025-12-01,23.61
+Coahuila de Zaragoza,2026-01-01,23.6
+Coahuila de Zaragoza,2026-02-01,23.56
+Coahuila de Zaragoza,2026-03-01,23.61
+Coahuila de Zaragoza,2026-04-01,23.68
+Coahuila de Zaragoza,2026-05-01,23.71
+Coahuila de Zaragoza,2026-06-01,23.81
+Coahuila de Zaragoza,2026-07-01,23.92
+Coahuila de Zaragoza,2026-08-01,23.84
+Coahuila de Zaragoza,2026-09-01,23.75
+Coahuila de Zaragoza,2026-10-01,23.78
+Colima,2017-01-01,16.06
+Colima,2017-02-01,16.04
+Colima,2017-03-01,15.96
+Colima,2017-04-01,15.99
+Colima,2017-05-01,15.9
+Colima,2017-06-01,15.79
+Colima,2017-07-01,15.71
+Colima,2017-08-01,15.78
+Colima,2017-09-01,16.01
+Colima,2017-10-01,16.13
+Colima,2017-11-01,16.22
+Colima,2017-12-01,16.35
+Colima,2018-01-01,16.84
+Colima,2018-02-01,17.36
+Colima,2018-03-01,17.56
+Colima,2018-04-01,17.65
+Colima,2018-05-01,17.81
+Colima,2018-06-01,18.03
+Colima,2018-07-01,18.38
+Colima,2018-08-01,18.92
+Colima,2018-09-01,19.17
+Colima,2018-10-01,19.35
+Colima,2018-11-01,19.38
+Colima,2018-12-01,19.18
+Colima,2019-01-01,18.99
+Colima,2019-02-01,19.53
+Colima,2019-03-01,19.98
+Colima,2019-04-01,19.78
+Colima,2019-05-01,19.72
+Colima,2019-06-01,19.52
+Colima,2019-07-01,19.58
+Colima,2019-08-01,19.54
+Colima,2019-09-01,19.57
+Colima,2019-10-01,19.54
+Colima,2019-11-01,19.53
+Colima,2019-12-01,19.61
+Colima,2020-01-01,19.72
+Colima,2020-02-01,19.67
+Colima,2020-03-01,17.66
+Colima,2020-04-01,15.05
+Colima,2020-05-01,16.5
+Colima,2020-06-01,17.92
+Colima,2020-07-01,18.64
+Colima,2020-08-01,18.71
+Colima,2020-09-01,18.77
+Colima,2020-10-01,18.48
+Colima,2020-11-01,17.66
+Colima,2020-12-01,17.76
+Colima,2021-01-01,18.88
+Colima,2021-02-01,19.72
+Colima,2021-03-01,19.92
+Colima,2021-04-01,20.0
+Colima,2021-05-01,20.1
+Colima,2021-06-01,20.1
+Colima,2021-07-01,20.22
+Colima,2021-08-01,20.26
+Colima,2021-09-01,20.23
+Colima,2021-10-01,20.15
+Colima,2021-11-01,20.08
+Colima,2021-12-01,20.35
+Colima,2022-01-01,20.71
+Colima,2022-02-01,20.9
+Colima,2022-03-01,21.2
+Colima,2022-04-01,21.38
+Colima,2022-05-01,21.48
+Colima,2022-06-01,21.52
+Colima,2022-07-01,21.73
+Colima,2022-08-01,21.91
+Colima,2022-09-01,21.9
+Colima,2022-10-01,22.07
+Colima,2022-11-01,22.02
+Colima,2022-12-01,21.85
+Colima,2023-01-01,22.06
+Colima,2023-02-01,22.1
+Colima,2023-03-01,22.17
+Colima,2023-04-01,22.25
+Colima,2023-05-01,22.21
+Colima,2023-06-01,22.26
+Colima,2023-07-01,22.39
+Colima,2023-08-01,22.54
+Colima,2023-09-01,22.54
+Colima,2023-10-01,22.53
+Colima,2023-11-01,22.63
+Colima,2023-12-01,22.56
+Colima,2024-01-01,22.66
+Colima,2024-02-01,23.3
+Colima,2024-03-01,23.71
+Colima,2024-04-01,24.03
+Colima,2024-05-01,24.11
+Colima,2024-06-01,24.17
+Colima,2024-07-01,24.4
+Colima,2024-08-01,24.57
+Colima,2024-09-01,24.56
+Colima,2024-10-01,24.55
+Colima,2024-11-01,24.6
+Colima,2024-12-01,24.6
+Colima,2025-01-01,24.81
+Colima,2025-02-01,24.76
+Colima,2025-03-01,24.04
+Colima,2025-04-01,23.9
+Colima,2025-05-01,23.8
+Colima,2025-06-01,23.74
+Colima,2025-07-01,23.74
+Colima,2025-08-01,23.76
+Colima,2025-09-01,23.79
+Colima,2025-10-01,23.8
+Colima,2025-11-01,23.8
+Colima,2025-12-01,23.8
+Colima,2026-01-01,23.78
+Colima,2026-02-01,23.76
+Colima,2026-03-01,23.82
+Colima,2026-04-01,23.85
+Colima,2026-05-01,23.86
+Colima,2026-06-01,23.87
+Colima,2026-07-01,23.86
+Colima,2026-08-01,23.85
+Colima,2026-09-01,23.83
+Colima,2026-10-01,23.84
+Durango,2017-01-01,16.25
+Durango,2017-02-01,16.23
+Durango,2017-03-01,16.15
+Durango,2017-04-01,16.17
+Durango,2017-05-01,16.07
+Durango,2017-06-01,15.98
+Durango,2017-07-01,15.89
+Durango,2017-08-01,15.97
+Durango,2017-09-01,16.2
+Durango,2017-10-01,16.34
+Durango,2017-11-01,16.48
+Durango,2017-12-01,16.66
+Durango,2018-01-01,17.24
+Durango,2018-02-01,17.85
+Durango,2018-03-01,18.02
+Durango,2018-04-01,18.1
+Durango,2018-05-01,18.25
+Durango,2018-06-01,18.49
+Durango,2018-07-01,18.81
+Durango,2018-08-01,19.3
+Durango,2018-09-01,19.58
+Durango,2018-10-01,19.78
+Durango,2018-11-01,19.73
+Durango,2018-12-01,19.48
+Durango,2019-01-01,19.27
+Durango,2019-02-01,19.61
+Durango,2019-03-01,20.1
+Durango,2019-04-01,19.9
+Durango,2019-05-01,19.83
+Durango,2019-06-01,19.7
+Durango,2019-07-01,19.8
+Durango,2019-08-01,19.76
+Durango,2019-09-01,19.91
+Durango,2019-10-01,19.9
+Durango,2019-11-01,19.9
+Durango,2019-12-01,20.04
+Durango,2020-01-01,20.2
+Durango,2020-02-01,20.12
+Durango,2020-03-01,18.65
+Durango,2020-04-01,15.95
+Durango,2020-05-01,16.86
+Durango,2020-06-01,18.22
+Durango,2020-07-01,19.06
+Durango,2020-08-01,19.1
+Durango,2020-09-01,19.09
+Durango,2020-10-01,18.84
+Durango,2020-11-01,18.21
+Durango,2020-12-01,18.39
+Durango,2021-01-01,19.42
+Durango,2021-02-01,20.18
+Durango,2021-03-01,20.65
+Durango,2021-04-01,20.78
+Durango,2021-05-01,20.78
+Durango,2021-06-01,20.76
+Durango,2021-07-01,20.77
+Durango,2021-08-01,20.74
+Durango,2021-09-01,20.59
+Durango,2021-10-01,20.46
+Durango,2021-11-01,20.38
+Durango,2021-12-01,20.54
+Durango,2022-01-01,20.85
+Durango,2022-02-01,21.06
+Durango,2022-03-01,21.52
+Durango,2022-04-01,21.9
+Durango,2022-05-01,22.15
+Durango,2022-06-01,22.28
+Durango,2022-07-01,22.32
+Durango,2022-08-01,22.4
+Durango,2022-09-01,22.24
+Durango,2022-10-01,22.36
+Durango,2022-11-01,22.16
+Durango,2022-12-01,21.73
+Durango,2023-01-01,21.99
+Durango,2023-02-01,22.04
+Durango,2023-03-01,22.1
+Durango,2023-04-01,22.33
+Durango,2023-05-01,22.38
+Durango,2023-06-01,22.45
+Durango,2023-07-01,22.57
+Durango,2023-08-01,22.86
+Durango,2023-09-01,22.93
+Durango,2023-10-01,23.04
+Durango,2023-11-01,22.93
+Durango,2023-12-01,22.69
+Durango,2024-01-01,22.69
+Durango,2024-02-01,23.12
+Durango,2024-03-01,23.24
+Durango,2024-04-01,23.48
+Durango,2024-05-01,23.65
+Durango,2024-06-01,23.78
+Durango,2024-07-01,24.16
+Durango,2024-08-01,24.4
+Durango,2024-09-01,24.33
+Durango,2024-10-01,24.42
+Durango,2024-11-01,24.83
+Durango,2024-12-01,25.08
+Durango,2025-01-01,25.32
+Durango,2025-02-01,25.07
+Durango,2025-03-01,23.99
+Durango,2025-04-01,23.98
+Durango,2025-05-01,23.97
+Durango,2025-06-01,23.92
+Durango,2025-07-01,23.91
+Durango,2025-08-01,23.99
+Durango,2025-09-01,24.02
+Durango,2025-10-01,24.01
+Durango,2025-11-01,23.97
+Durango,2025-12-01,23.95
+Durango,2026-01-01,23.92
+Durango,2026-02-01,23.88
+Durango,2026-03-01,23.97
+Durango,2026-04-01,24.04
+Durango,2026-05-01,24.01
+Durango,2026-06-01,24.01
+Durango,2026-07-01,24.07
+Durango,2026-08-01,24.14
+Durango,2026-09-01,24.04
+Durango,2026-10-01,24.05
+Guanajuato,2017-01-01,16.09
+Guanajuato,2017-02-01,16.08
+Guanajuato,2017-03-01,16.0
+Guanajuato,2017-04-01,16.03
+Guanajuato,2017-05-01,15.94
+Guanajuato,2017-06-01,15.84
+Guanajuato,2017-07-01,15.75
+Guanajuato,2017-08-01,15.82
+Guanajuato,2017-09-01,16.04
+Guanajuato,2017-10-01,16.17
+Guanajuato,2017-11-01,16.26
+Guanajuato,2017-12-01,16.4
+Guanajuato,2018-01-01,17.02
+Guanajuato,2018-02-01,17.72
+Guanajuato,2018-03-01,17.98
+Guanajuato,2018-04-01,18.06
+Guanajuato,2018-05-01,18.2
+Guanajuato,2018-06-01,18.42
+Guanajuato,2018-07-01,18.83
+Guanajuato,2018-08-01,19.43
+Guanajuato,2018-09-01,19.69
+Guanajuato,2018-10-01,19.93
+Guanajuato,2018-11-01,19.95
+Guanajuato,2018-12-01,19.7
+Guanajuato,2019-01-01,19.72
+Guanajuato,2019-02-01,20.17
+Guanajuato,2019-03-01,20.53
+Guanajuato,2019-04-01,20.27
+Guanajuato,2019-05-01,20.14
+Guanajuato,2019-06-01,20.02
+Guanajuato,2019-07-01,20.11
+Guanajuato,2019-08-01,20.06
+Guanajuato,2019-09-01,20.13
+Guanajuato,2019-10-01,20.14
+Guanajuato,2019-11-01,20.15
+Guanajuato,2019-12-01,20.22
+Guanajuato,2020-01-01,20.29
+Guanajuato,2020-02-01,20.22
+Guanajuato,2020-03-01,18.41
+Guanajuato,2020-04-01,15.43
+Guanajuato,2020-05-01,16.48
+Guanajuato,2020-06-01,17.91
+Guanajuato,2020-07-01,18.99
+Guanajuato,2020-08-01,19.03
+Guanajuato,2020-09-01,18.88
+Guanajuato,2020-10-01,18.62
+Guanajuato,2020-11-01,17.94
+Guanajuato,2020-12-01,18.13
+Guanajuato,2021-01-01,19.17
+Guanajuato,2021-02-01,20.06
+Guanajuato,2021-03-01,20.36
+Guanajuato,2021-04-01,20.4
+Guanajuato,2021-05-01,20.43
+Guanajuato,2021-06-01,20.47
+Guanajuato,2021-07-01,20.42
+Guanajuato,2021-08-01,20.3
+Guanajuato,2021-09-01,20.17
+Guanajuato,2021-10-01,20.07
+Guanajuato,2021-11-01,20.01
+Guanajuato,2021-12-01,20.2
+Guanajuato,2022-01-01,20.59
+Guanajuato,2022-02-01,20.78
+Guanajuato,2022-03-01,21.25
+Guanajuato,2022-04-01,21.45
+Guanajuato,2022-05-01,21.69
+Guanajuato,2022-06-01,21.85
+Guanajuato,2022-07-01,21.95
+Guanajuato,2022-08-01,21.99
+Guanajuato,2022-09-01,21.93
+Guanajuato,2022-10-01,22.05
+Guanajuato,2022-11-01,22.01
+Guanajuato,2022-12-01,21.75
+Guanajuato,2023-01-01,22.0
+Guanajuato,2023-02-01,22.07
+Guanajuato,2023-03-01,22.05
+Guanajuato,2023-04-01,22.14
+Guanajuato,2023-05-01,22.13
+Guanajuato,2023-06-01,22.18
+Guanajuato,2023-07-01,22.25
+Guanajuato,2023-08-01,22.46
+Guanajuato,2023-09-01,22.5
+Guanajuato,2023-10-01,22.5
+Guanajuato,2023-11-01,22.49
+Guanajuato,2023-12-01,22.39
+Guanajuato,2024-01-01,22.54
+Guanajuato,2024-02-01,23.07
+Guanajuato,2024-03-01,23.24
+Guanajuato,2024-04-01,23.41
+Guanajuato,2024-05-01,23.5
+Guanajuato,2024-06-01,23.62
+Guanajuato,2024-07-01,24.06
+Guanajuato,2024-08-01,24.33
+Guanajuato,2024-09-01,24.29
+Guanajuato,2024-10-01,24.29
+Guanajuato,2024-11-01,24.36
+Guanajuato,2024-12-01,24.4
+Guanajuato,2025-01-01,24.67
+Guanajuato,2025-02-01,24.71
+Guanajuato,2025-03-01,24.1
+Guanajuato,2025-04-01,23.88
+Guanajuato,2025-05-01,23.83
+Guanajuato,2025-06-01,23.79
+Guanajuato,2025-07-01,23.78
+Guanajuato,2025-08-01,23.77
+Guanajuato,2025-09-01,23.77
+Guanajuato,2025-10-01,23.79
+Guanajuato,2025-11-01,23.79
+Guanajuato,2025-12-01,23.8
+Guanajuato,2026-01-01,23.78
+Guanajuato,2026-02-01,23.76
+Guanajuato,2026-03-01,23.82
+Guanajuato,2026-04-01,23.9
+Guanajuato,2026-05-01,23.88
+Guanajuato,2026-06-01,23.86
+Guanajuato,2026-07-01,23.86
+Guanajuato,2026-08-01,23.85
+Guanajuato,2026-09-01,23.85
+Guanajuato,2026-10-01,23.86
+Guerrero,2017-01-01,16.05
+Guerrero,2017-02-01,16.03
+Guerrero,2017-03-01,15.98
+Guerrero,2017-04-01,16.0
+Guerrero,2017-05-01,15.91
+Guerrero,2017-06-01,15.8
+Guerrero,2017-07-01,15.71
+Guerrero,2017-08-01,15.78
+Guerrero,2017-09-01,16.0
+Guerrero,2017-10-01,16.14
+Guerrero,2017-11-01,16.22
+Guerrero,2017-12-01,16.36
+Guerrero,2018-01-01,16.91
+Guerrero,2018-02-01,17.53
+Guerrero,2018-03-01,17.76
+Guerrero,2018-04-01,17.87
+Guerrero,2018-05-01,18.04
+Guerrero,2018-06-01,18.29
+Guerrero,2018-07-01,18.73
+Guerrero,2018-08-01,19.25
+Guerrero,2018-09-01,19.47
+Guerrero,2018-10-01,19.66
+Guerrero,2018-11-01,19.56
+Guerrero,2018-12-01,19.24
+Guerrero,2019-01-01,19.07
+Guerrero,2019-02-01,19.61
+Guerrero,2019-03-01,20.08
+Guerrero,2019-04-01,19.88
+Guerrero,2019-05-01,19.83
+Guerrero,2019-06-01,19.65
+Guerrero,2019-07-01,19.77
+Guerrero,2019-08-01,19.71
+Guerrero,2019-09-01,19.85
+Guerrero,2019-10-01,19.79
+Guerrero,2019-11-01,19.86
+Guerrero,2019-12-01,20.01
+Guerrero,2020-01-01,20.13
+Guerrero,2020-02-01,20.0
+Guerrero,2020-03-01,18.31
+Guerrero,2020-04-01,15.75
+Guerrero,2020-05-01,17.09
+Guerrero,2020-06-01,18.48
+Guerrero,2020-07-01,19.42
+Guerrero,2020-08-01,19.5
+Guerrero,2020-09-01,19.44
+Guerrero,2020-10-01,19.35
+Guerrero,2020-11-01,18.89
+Guerrero,2020-12-01,19.09
+Guerrero,2021-01-01,20.04
+Guerrero,2021-02-01,20.76
+Guerrero,2021-03-01,20.97
+Guerrero,2021-04-01,21.15
+Guerrero,2021-05-01,21.32
+Guerrero,2021-06-01,21.4
+Guerrero,2021-07-01,21.5
+Guerrero,2021-08-01,21.57
+Guerrero,2021-09-01,21.61
+Guerrero,2021-10-01,21.71
+Guerrero,2021-11-01,21.62
+Guerrero,2021-12-01,21.78
+Guerrero,2022-01-01,22.04
+Guerrero,2022-02-01,22.14
+Guerrero,2022-03-01,22.46
+Guerrero,2022-04-01,22.58
+Guerrero,2022-05-01,22.67
+Guerrero,2022-06-01,22.69
+Guerrero,2022-07-01,22.84
+Guerrero,2022-08-01,22.93
+Guerrero,2022-09-01,22.89
+Guerrero,2022-10-01,23.1
+Guerrero,2022-11-01,22.99
+Guerrero,2022-12-01,22.94
+Guerrero,2023-01-01,23.16
+Guerrero,2023-02-01,23.23
+Guerrero,2023-03-01,23.33
+Guerrero,2023-04-01,23.38
+Guerrero,2023-05-01,23.41
+Guerrero,2023-06-01,23.43
+Guerrero,2023-07-01,23.48
+Guerrero,2023-08-01,23.5
+Guerrero,2023-09-01,23.51
+Guerrero,2023-10-01,23.55
+Guerrero,2023-11-01,23.6
+Guerrero,2023-12-01,23.59
+Guerrero,2024-01-01,23.79
+Guerrero,2024-02-01,24.21
+Guerrero,2024-03-01,24.34
+Guerrero,2024-04-01,24.55
+Guerrero,2024-05-01,24.59
+Guerrero,2024-06-01,24.66
+Guerrero,2024-07-01,24.87
+Guerrero,2024-08-01,24.95
+Guerrero,2024-09-01,24.81
+Guerrero,2024-10-01,24.92
+Guerrero,2024-11-01,24.98
+Guerrero,2024-12-01,25.0
+Guerrero,2025-01-01,25.21
+Guerrero,2025-02-01,25.13
+Guerrero,2025-03-01,24.08
+Guerrero,2025-04-01,23.93
+Guerrero,2025-05-01,23.89
+Guerrero,2025-06-01,23.87
+Guerrero,2025-07-01,23.87
+Guerrero,2025-08-01,23.87
+Guerrero,2025-09-01,23.87
+Guerrero,2025-10-01,23.87
+Guerrero,2025-11-01,23.85
+Guerrero,2025-12-01,23.84
+Guerrero,2026-01-01,23.85
+Guerrero,2026-02-01,23.84
+Guerrero,2026-03-01,23.86
+Guerrero,2026-04-01,23.88
+Guerrero,2026-05-01,23.89
+Guerrero,2026-06-01,23.9
+Guerrero,2026-07-01,23.88
+Guerrero,2026-08-01,23.88
+Guerrero,2026-09-01,23.87
+Guerrero,2026-10-01,23.86
+Hidalgo,2017-01-01,15.86
+Hidalgo,2017-02-01,15.87
+Hidalgo,2017-03-01,15.79
+Hidalgo,2017-04-01,15.81
+Hidalgo,2017-05-01,15.72
+Hidalgo,2017-06-01,15.61
+Hidalgo,2017-07-01,15.52
+Hidalgo,2017-08-01,15.6
+Hidalgo,2017-09-01,15.82
+Hidalgo,2017-10-01,15.95
+Hidalgo,2017-11-01,16.03
+Hidalgo,2017-12-01,16.1
+Hidalgo,2018-01-01,16.61
+Hidalgo,2018-02-01,17.21
+Hidalgo,2018-03-01,17.44
+Hidalgo,2018-04-01,17.51
+Hidalgo,2018-05-01,17.67
+Hidalgo,2018-06-01,17.9
+Hidalgo,2018-07-01,18.3
+Hidalgo,2018-08-01,18.85
+Hidalgo,2018-09-01,19.05
+Hidalgo,2018-10-01,19.23
+Hidalgo,2018-11-01,19.16
+Hidalgo,2018-12-01,18.84
+Hidalgo,2019-01-01,18.69
+Hidalgo,2019-02-01,19.16
+Hidalgo,2019-03-01,19.54
+Hidalgo,2019-04-01,19.38
+Hidalgo,2019-05-01,19.3
+Hidalgo,2019-06-01,19.14
+Hidalgo,2019-07-01,19.25
+Hidalgo,2019-08-01,19.06
+Hidalgo,2019-09-01,19.09
+Hidalgo,2019-10-01,18.97
+Hidalgo,2019-11-01,18.98
+Hidalgo,2019-12-01,19.09
+Hidalgo,2020-01-01,19.14
+Hidalgo,2020-02-01,19.02
+Hidalgo,2020-03-01,17.08
+Hidalgo,2020-04-01,14.32
+Hidalgo,2020-05-01,15.75
+Hidalgo,2020-06-01,17.27
+Hidalgo,2020-07-01,18.4
+Hidalgo,2020-08-01,18.36
+Hidalgo,2020-09-01,18.23
+Hidalgo,2020-10-01,18.01
+Hidalgo,2020-11-01,17.24
+Hidalgo,2020-12-01,17.59
+Hidalgo,2021-01-01,18.76
+Hidalgo,2021-02-01,19.66
+Hidalgo,2021-03-01,19.9
+Hidalgo,2021-04-01,19.85
+Hidalgo,2021-05-01,19.85
+Hidalgo,2021-06-01,19.87
+Hidalgo,2021-07-01,19.83
+Hidalgo,2021-08-01,19.89
+Hidalgo,2021-09-01,19.87
+Hidalgo,2021-10-01,19.79
+Hidalgo,2021-11-01,19.68
+Hidalgo,2021-12-01,19.94
+Hidalgo,2022-01-01,20.37
+Hidalgo,2022-02-01,20.52
+Hidalgo,2022-03-01,20.88
+Hidalgo,2022-04-01,21.04
+Hidalgo,2022-05-01,21.17
+Hidalgo,2022-06-01,21.22
+Hidalgo,2022-07-01,21.34
+Hidalgo,2022-08-01,21.38
+Hidalgo,2022-09-01,21.26
+Hidalgo,2022-10-01,21.52
+Hidalgo,2022-11-01,21.26
+Hidalgo,2022-12-01,20.99
+Hidalgo,2023-01-01,21.37
+Hidalgo,2023-02-01,21.36
+Hidalgo,2023-03-01,21.43
+Hidalgo,2023-04-01,21.55
+Hidalgo,2023-05-01,21.53
+Hidalgo,2023-06-01,21.59
+Hidalgo,2023-07-01,21.72
+Hidalgo,2023-08-01,21.86
+Hidalgo,2023-09-01,21.82
+Hidalgo,2023-10-01,21.8
+Hidalgo,2023-11-01,21.82
+Hidalgo,2023-12-01,21.76
+Hidalgo,2024-01-01,22.08
+Hidalgo,2024-02-01,22.93
+Hidalgo,2024-03-01,23.06
+Hidalgo,2024-04-01,23.18
+Hidalgo,2024-05-01,23.26
+Hidalgo,2024-06-01,23.4
+Hidalgo,2024-07-01,23.65
+Hidalgo,2024-08-01,23.82
+Hidalgo,2024-09-01,23.67
+Hidalgo,2024-10-01,23.73
+Hidalgo,2024-11-01,23.78
+Hidalgo,2024-12-01,23.79
+Hidalgo,2025-01-01,24.15
+Hidalgo,2025-02-01,24.06
+Hidalgo,2025-03-01,23.76
+Hidalgo,2025-04-01,23.68
+Hidalgo,2025-05-01,23.62
+Hidalgo,2025-06-01,23.59
+Hidalgo,2025-07-01,23.59
+Hidalgo,2025-08-01,23.6
+Hidalgo,2025-09-01,23.6
+Hidalgo,2025-10-01,23.6
+Hidalgo,2025-11-01,23.59
+Hidalgo,2025-12-01,23.56
+Hidalgo,2026-01-01,23.55
+Hidalgo,2026-02-01,23.53
+Hidalgo,2026-03-01,23.62
+Hidalgo,2026-04-01,23.67
+Hidalgo,2026-05-01,23.68
+Hidalgo,2026-06-01,23.68
+Hidalgo,2026-07-01,23.67
+Hidalgo,2026-08-01,23.66
+Hidalgo,2026-09-01,23.66
+Hidalgo,2026-10-01,23.67
+Jalisco,2017-01-01,16.45
+Jalisco,2017-02-01,16.44
+Jalisco,2017-03-01,16.36
+Jalisco,2017-04-01,16.36
+Jalisco,2017-05-01,16.25
+Jalisco,2017-06-01,16.12
+Jalisco,2017-07-01,16.03
+Jalisco,2017-08-01,16.09
+Jalisco,2017-09-01,16.32
+Jalisco,2017-10-01,16.45
+Jalisco,2017-11-01,16.52
+Jalisco,2017-12-01,16.67
+Jalisco,2018-01-01,17.28
+Jalisco,2018-02-01,18.09
+Jalisco,2018-03-01,18.33
+Jalisco,2018-04-01,18.41
+Jalisco,2018-05-01,18.64
+Jalisco,2018-06-01,18.94
+Jalisco,2018-07-01,19.22
+Jalisco,2018-08-01,19.63
+Jalisco,2018-09-01,19.89
+Jalisco,2018-10-01,20.13
+Jalisco,2018-11-01,20.18
+Jalisco,2018-12-01,19.96
+Jalisco,2019-01-01,19.89
+Jalisco,2019-02-01,20.3
+Jalisco,2019-03-01,20.77
+Jalisco,2019-04-01,20.66
+Jalisco,2019-05-01,20.65
+Jalisco,2019-06-01,20.52
+Jalisco,2019-07-01,20.53
+Jalisco,2019-08-01,20.4
+Jalisco,2019-09-01,20.36
+Jalisco,2019-10-01,20.34
+Jalisco,2019-11-01,20.34
+Jalisco,2019-12-01,20.46
+Jalisco,2020-01-01,20.56
+Jalisco,2020-02-01,20.44
+Jalisco,2020-03-01,18.92
+Jalisco,2020-04-01,16.03
+Jalisco,2020-05-01,17.03
+Jalisco,2020-06-01,18.36
+Jalisco,2020-07-01,19.38
+Jalisco,2020-08-01,19.36
+Jalisco,2020-09-01,19.23
+Jalisco,2020-10-01,19.05
+Jalisco,2020-11-01,18.32
+Jalisco,2020-12-01,18.45
+Jalisco,2021-01-01,19.4
+Jalisco,2021-02-01,20.19
+Jalisco,2021-03-01,20.69
+Jalisco,2021-04-01,20.74
+Jalisco,2021-05-01,20.77
+Jalisco,2021-06-01,20.79
+Jalisco,2021-07-01,20.71
+Jalisco,2021-08-01,20.66
+Jalisco,2021-09-01,20.57
+Jalisco,2021-10-01,20.52
+Jalisco,2021-11-01,20.47
+Jalisco,2021-12-01,20.78
+Jalisco,2022-01-01,21.19
+Jalisco,2022-02-01,21.38
+Jalisco,2022-03-01,21.92
+Jalisco,2022-04-01,22.14
+Jalisco,2022-05-01,22.32
+Jalisco,2022-06-01,22.58
+Jalisco,2022-07-01,22.56
+Jalisco,2022-08-01,22.55
+Jalisco,2022-09-01,22.26
+Jalisco,2022-10-01,22.42
+Jalisco,2022-11-01,22.42
+Jalisco,2022-12-01,22.17
+Jalisco,2023-01-01,22.31
+Jalisco,2023-02-01,22.4
+Jalisco,2023-03-01,22.52
+Jalisco,2023-04-01,22.66
+Jalisco,2023-05-01,22.49
+Jalisco,2023-06-01,22.57
+Jalisco,2023-07-01,22.72
+Jalisco,2023-08-01,22.95
+Jalisco,2023-09-01,23.06
+Jalisco,2023-10-01,23.06
+Jalisco,2023-11-01,22.95
+Jalisco,2023-12-01,22.79
+Jalisco,2024-01-01,22.96
+Jalisco,2024-02-01,23.66
+Jalisco,2024-03-01,23.97
+Jalisco,2024-04-01,24.16
+Jalisco,2024-05-01,24.27
+Jalisco,2024-06-01,24.42
+Jalisco,2024-07-01,24.77
+Jalisco,2024-08-01,24.89
+Jalisco,2024-09-01,24.73
+Jalisco,2024-10-01,24.54
+Jalisco,2024-11-01,24.3
+Jalisco,2024-12-01,24.23
+Jalisco,2025-01-01,24.63
+Jalisco,2025-02-01,24.61
+Jalisco,2025-03-01,24.06
+Jalisco,2025-04-01,23.94
+Jalisco,2025-05-01,23.93
+Jalisco,2025-06-01,23.9
+Jalisco,2025-07-01,23.89
+Jalisco,2025-08-01,23.89
+Jalisco,2025-09-01,23.96
+Jalisco,2025-10-01,23.96
+Jalisco,2025-11-01,23.97
+Jalisco,2025-12-01,23.97
+Jalisco,2026-01-01,23.93
+Jalisco,2026-02-01,23.9
+Jalisco,2026-03-01,23.96
+Jalisco,2026-04-01,24.0
+Jalisco,2026-05-01,23.99
+Jalisco,2026-06-01,23.99
+Jalisco,2026-07-01,23.98
+Jalisco,2026-08-01,23.97
+Jalisco,2026-09-01,23.98
+Jalisco,2026-10-01,23.99
+Michoacán de Ocampo,2017-01-01,16.2
+Michoacán de Ocampo,2017-02-01,16.21
+Michoacán de Ocampo,2017-03-01,16.14
+Michoacán de Ocampo,2017-04-01,16.16
+Michoacán de Ocampo,2017-05-01,16.07
+Michoacán de Ocampo,2017-06-01,15.97
+Michoacán de Ocampo,2017-07-01,15.9
+Michoacán de Ocampo,2017-08-01,15.96
+Michoacán de Ocampo,2017-09-01,16.19
+Michoacán de Ocampo,2017-10-01,16.32
+Michoacán de Ocampo,2017-11-01,16.4
+Michoacán de Ocampo,2017-12-01,16.56
+Michoacán de Ocampo,2018-01-01,17.18
+Michoacán de Ocampo,2018-02-01,17.9
+Michoacán de Ocampo,2018-03-01,18.11
+Michoacán de Ocampo,2018-04-01,18.19
+Michoacán de Ocampo,2018-05-01,18.36
+Michoacán de Ocampo,2018-06-01,18.6
+Michoacán de Ocampo,2018-07-01,19.03
+Michoacán de Ocampo,2018-08-01,19.56
+Michoacán de Ocampo,2018-09-01,19.75
+Michoacán de Ocampo,2018-10-01,19.96
+Michoacán de Ocampo,2018-11-01,19.94
+Michoacán de Ocampo,2018-12-01,19.68
+Michoacán de Ocampo,2019-01-01,19.57
+Michoacán de Ocampo,2019-02-01,20.31
+Michoacán de Ocampo,2019-03-01,20.68
+Michoacán de Ocampo,2019-04-01,20.34
+Michoacán de Ocampo,2019-05-01,20.09
+Michoacán de Ocampo,2019-06-01,19.88
+Michoacán de Ocampo,2019-07-01,19.94
+Michoacán de Ocampo,2019-08-01,19.9
+Michoacán de Ocampo,2019-09-01,19.98
+Michoacán de Ocampo,2019-10-01,19.92
+Michoacán de Ocampo,2019-11-01,19.95
+Michoacán de Ocampo,2019-12-01,20.08
+Michoacán de Ocampo,2020-01-01,20.17
+Michoacán de Ocampo,2020-02-01,20.02
+Michoacán de Ocampo,2020-03-01,17.93
+Michoacán de Ocampo,2020-04-01,15.4
+Michoacán de Ocampo,2020-05-01,16.94
+Michoacán de Ocampo,2020-06-01,18.4
+Michoacán de Ocampo,2020-07-01,19.22
+Michoacán de Ocampo,2020-08-01,19.16
+Michoacán de Ocampo,2020-09-01,19.02
+Michoacán de Ocampo,2020-10-01,18.88
+Michoacán de Ocampo,2020-11-01,18.19
+Michoacán de Ocampo,2020-12-01,18.47
+Michoacán de Ocampo,2021-01-01,19.61
+Michoacán de Ocampo,2021-02-01,20.4
+Michoacán de Ocampo,2021-03-01,20.6
+Michoacán de Ocampo,2021-04-01,20.66
+Michoacán de Ocampo,2021-05-01,20.73
+Michoacán de Ocampo,2021-06-01,20.82
+Michoacán de Ocampo,2021-07-01,20.81
+Michoacán de Ocampo,2021-08-01,20.8
+Michoacán de Ocampo,2021-09-01,20.78
+Michoacán de Ocampo,2021-10-01,20.81
+Michoacán de Ocampo,2021-11-01,20.66
+Michoacán de Ocampo,2021-12-01,20.93
+Michoacán de Ocampo,2022-01-01,21.24
+Michoacán de Ocampo,2022-02-01,21.42
+Michoacán de Ocampo,2022-03-01,21.72
+Michoacán de Ocampo,2022-04-01,21.87
+Michoacán de Ocampo,2022-05-01,21.96
+Michoacán de Ocampo,2022-06-01,21.96
+Michoacán de Ocampo,2022-07-01,22.14
+Michoacán de Ocampo,2022-08-01,22.27
+Michoacán de Ocampo,2022-09-01,22.14
+Michoacán de Ocampo,2022-10-01,22.34
+Michoacán de Ocampo,2022-11-01,22.15
+Michoacán de Ocampo,2022-12-01,22.06
+Michoacán de Ocampo,2023-01-01,22.39
+Michoacán de Ocampo,2023-02-01,22.41
+Michoacán de Ocampo,2023-03-01,22.45
+Michoacán de Ocampo,2023-04-01,22.48
+Michoacán de Ocampo,2023-05-01,22.5
+Michoacán de Ocampo,2023-06-01,22.58
+Michoacán de Ocampo,2023-07-01,22.69
+Michoacán de Ocampo,2023-08-01,22.87
+Michoacán de Ocampo,2023-09-01,22.84
+Michoacán de Ocampo,2023-10-01,22.8
+Michoacán de Ocampo,2023-11-01,22.82
+Michoacán de Ocampo,2023-12-01,22.75
+Michoacán de Ocampo,2024-01-01,23.0
+Michoacán de Ocampo,2024-02-01,23.86
+Michoacán de Ocampo,2024-03-01,24.04
+Michoacán de Ocampo,2024-04-01,24.14
+Michoacán de Ocampo,2024-05-01,24.15
+Michoacán de Ocampo,2024-06-01,24.3
+Michoacán de Ocampo,2024-07-01,24.57
+Michoacán de Ocampo,2024-08-01,24.75
+Michoacán de Ocampo,2024-09-01,24.64
+Michoacán de Ocampo,2024-10-01,24.7
+Michoacán de Ocampo,2024-11-01,24.78
+Michoacán de Ocampo,2024-12-01,24.82
+Michoacán de Ocampo,2025-01-01,25.1
+Michoacán de Ocampo,2025-02-01,25.02
+Michoacán de Ocampo,2025-03-01,24.1
+Michoacán de Ocampo,2025-04-01,23.93
+Michoacán de Ocampo,2025-05-01,23.88
+Michoacán de Ocampo,2025-06-01,23.89
+Michoacán de Ocampo,2025-07-01,23.89
+Michoacán de Ocampo,2025-08-01,23.88
+Michoacán de Ocampo,2025-09-01,23.88
+Michoacán de Ocampo,2025-10-01,23.89
+Michoacán de Ocampo,2025-11-01,23.9
+Michoacán de Ocampo,2025-12-01,23.93
+Michoacán de Ocampo,2026-01-01,23.92
+Michoacán de Ocampo,2026-02-01,23.89
+Michoacán de Ocampo,2026-03-01,23.94
+Michoacán de Ocampo,2026-04-01,24.0
+Michoacán de Ocampo,2026-05-01,23.98
+Michoacán de Ocampo,2026-06-01,23.98
+Michoacán de Ocampo,2026-07-01,23.95
+Michoacán de Ocampo,2026-08-01,23.95
+Michoacán de Ocampo,2026-09-01,23.96
+Michoacán de Ocampo,2026-10-01,23.97
+Morelos,2017-01-01,15.91
+Morelos,2017-02-01,15.89
+Morelos,2017-03-01,15.81
+Morelos,2017-04-01,15.84
+Morelos,2017-05-01,15.75
+Morelos,2017-06-01,15.65
+Morelos,2017-07-01,15.56
+Morelos,2017-08-01,15.63
+Morelos,2017-09-01,15.86
+Morelos,2017-10-01,15.98
+Morelos,2017-11-01,16.07
+Morelos,2017-12-01,16.18
+Morelos,2018-01-01,16.77
+Morelos,2018-02-01,17.42
+Morelos,2018-03-01,17.66
+Morelos,2018-04-01,17.75
+Morelos,2018-05-01,17.91
+Morelos,2018-06-01,18.16
+Morelos,2018-07-01,18.58
+Morelos,2018-08-01,19.14
+Morelos,2018-09-01,19.34
+Morelos,2018-10-01,19.53
+Morelos,2018-11-01,19.52
+Morelos,2018-12-01,19.34
+Morelos,2019-01-01,19.11
+Morelos,2019-02-01,19.43
+Morelos,2019-03-01,19.83
+Morelos,2019-04-01,19.74
+Morelos,2019-05-01,19.66
+Morelos,2019-06-01,19.54
+Morelos,2019-07-01,19.57
+Morelos,2019-08-01,19.47
+Morelos,2019-09-01,19.44
+Morelos,2019-10-01,19.36
+Morelos,2019-11-01,19.34
+Morelos,2019-12-01,19.46
+Morelos,2020-01-01,19.58
+Morelos,2020-02-01,19.54
+Morelos,2020-03-01,18.01
+Morelos,2020-04-01,14.86
+Morelos,2020-05-01,16.15
+Morelos,2020-06-01,17.64
+Morelos,2020-07-01,18.59
+Morelos,2020-08-01,18.6
+Morelos,2020-09-01,18.49
+Morelos,2020-10-01,18.31
+Morelos,2020-11-01,17.57
+Morelos,2020-12-01,17.83
+Morelos,2021-01-01,18.96
+Morelos,2021-02-01,19.81
+Morelos,2021-03-01,20.01
+Morelos,2021-04-01,20.0
+Morelos,2021-05-01,19.99
+Morelos,2021-06-01,20.04
+Morelos,2021-07-01,20.19
+Morelos,2021-08-01,20.27
+Morelos,2021-09-01,20.18
+Morelos,2021-10-01,20.09
+Morelos,2021-11-01,20.0
+Morelos,2021-12-01,20.19
+Morelos,2022-01-01,20.56
+Morelos,2022-02-01,20.75
+Morelos,2022-03-01,21.07
+Morelos,2022-04-01,21.17
+Morelos,2022-05-01,21.25
+Morelos,2022-06-01,21.29
+Morelos,2022-07-01,21.44
+Morelos,2022-08-01,21.49
+Morelos,2022-09-01,21.39
+Morelos,2022-10-01,21.58
+Morelos,2022-11-01,21.42
+Morelos,2022-12-01,21.24
+Morelos,2023-01-01,21.49
+Morelos,2023-02-01,21.53
+Morelos,2023-03-01,21.64
+Morelos,2023-04-01,21.81
+Morelos,2023-05-01,21.84
+Morelos,2023-06-01,21.92
+Morelos,2023-07-01,21.99
+Morelos,2023-08-01,22.16
+Morelos,2023-09-01,22.12
+Morelos,2023-10-01,22.09
+Morelos,2023-11-01,22.12
+Morelos,2023-12-01,22.07
+Morelos,2024-01-01,22.29
+Morelos,2024-02-01,23.18
+Morelos,2024-03-01,23.33
+Morelos,2024-04-01,23.4
+Morelos,2024-05-01,23.5
+Morelos,2024-06-01,23.57
+Morelos,2024-07-01,23.84
+Morelos,2024-08-01,23.97
+Morelos,2024-09-01,23.84
+Morelos,2024-10-01,23.9
+Morelos,2024-11-01,23.94
+Morelos,2024-12-01,23.97
+Morelos,2025-01-01,24.3
+Morelos,2025-02-01,24.26
+Morelos,2025-03-01,23.86
+Morelos,2025-04-01,23.82
+Morelos,2025-05-01,23.78
+Morelos,2025-06-01,23.78
+Morelos,2025-07-01,23.77
+Morelos,2025-08-01,23.75
+Morelos,2025-09-01,23.74
+Morelos,2025-10-01,23.74
+Morelos,2025-11-01,23.74
+Morelos,2025-12-01,23.75
+Morelos,2026-01-01,23.74
+Morelos,2026-02-01,23.72
+Morelos,2026-03-01,23.74
+Morelos,2026-04-01,23.8
+Morelos,2026-05-01,23.8
+Morelos,2026-06-01,23.81
+Morelos,2026-07-01,23.81
+Morelos,2026-08-01,23.81
+Morelos,2026-09-01,23.81
+Morelos,2026-10-01,23.8
+México,2017-01-01,16.16
+México,2017-02-01,16.14
+México,2017-03-01,16.05
+México,2017-04-01,16.06
+México,2017-05-01,15.95
+México,2017-06-01,15.83
+México,2017-07-01,15.75
+México,2017-08-01,15.81
+México,2017-09-01,16.03
+México,2017-10-01,16.15
+México,2017-11-01,16.24
+México,2017-12-01,16.36
+México,2018-01-01,16.91
+México,2018-02-01,17.63
+México,2018-03-01,17.87
+México,2018-04-01,17.96
+México,2018-05-01,18.17
+México,2018-06-01,18.45
+México,2018-07-01,18.75
+México,2018-08-01,19.16
+México,2018-09-01,19.39
+México,2018-10-01,19.61
+México,2018-11-01,19.62
+México,2018-12-01,19.43
+México,2019-01-01,19.39
+México,2019-02-01,19.76
+México,2019-03-01,20.3
+México,2019-04-01,20.23
+México,2019-05-01,20.18
+México,2019-06-01,19.99
+México,2019-07-01,20.0
+México,2019-08-01,19.85
+México,2019-09-01,19.84
+México,2019-10-01,19.76
+México,2019-11-01,19.75
+México,2019-12-01,19.92
+México,2020-01-01,20.02
+México,2020-02-01,19.89
+México,2020-03-01,18.19
+México,2020-04-01,14.96
+México,2020-05-01,16.33
+México,2020-06-01,17.75
+México,2020-07-01,18.77
+México,2020-08-01,18.76
+México,2020-09-01,18.59
+México,2020-10-01,18.38
+México,2020-11-01,17.6
+México,2020-12-01,17.84
+México,2021-01-01,18.97
+México,2021-02-01,19.92
+México,2021-03-01,20.25
+México,2021-04-01,20.22
+México,2021-05-01,20.28
+México,2021-06-01,20.32
+México,2021-07-01,20.26
+México,2021-08-01,20.23
+México,2021-09-01,20.16
+México,2021-10-01,20.03
+México,2021-11-01,19.99
+México,2021-12-01,20.27
+México,2022-01-01,20.65
+México,2022-02-01,20.82
+México,2022-03-01,21.31
+México,2022-04-01,21.47
+México,2022-05-01,21.69
+México,2022-06-01,21.88
+México,2022-07-01,21.89
+México,2022-08-01,21.88
+México,2022-09-01,21.65
+México,2022-10-01,21.82
+México,2022-11-01,21.76
+México,2022-12-01,21.54
+México,2023-01-01,21.73
+México,2023-02-01,21.76
+México,2023-03-01,21.89
+México,2023-04-01,22.11
+México,2023-05-01,22.0
+México,2023-06-01,22.02
+México,2023-07-01,22.07
+México,2023-08-01,22.18
+México,2023-09-01,22.32
+México,2023-10-01,22.29
+México,2023-11-01,22.18
+México,2023-12-01,22.03
+México,2024-01-01,22.08
+México,2024-02-01,22.75
+México,2024-03-01,22.94
+México,2024-04-01,23.15
+México,2024-05-01,23.38
+México,2024-06-01,23.48
+México,2024-07-01,23.69
+México,2024-08-01,23.85
+México,2024-09-01,23.71
+México,2024-10-01,23.66
+México,2024-11-01,23.6
+México,2024-12-01,23.66
+México,2025-01-01,24.09
+México,2025-02-01,24.05
+México,2025-03-01,23.77
+México,2025-04-01,23.7
+México,2025-05-01,23.67
+México,2025-06-01,23.64
+México,2025-07-01,23.64
+México,2025-08-01,23.65
+México,2025-09-01,23.66
+México,2025-10-01,23.66
+México,2025-11-01,23.65
+México,2025-12-01,23.65
+México,2026-01-01,23.63
+México,2026-02-01,23.58
+México,2026-03-01,23.67
+México,2026-04-01,23.71
+México,2026-05-01,23.71
+México,2026-06-01,23.7
+México,2026-07-01,23.72
+México,2026-08-01,23.7
+México,2026-09-01,23.71
+México,2026-10-01,23.72
+Nayarit,2017-01-01,16.32
+Nayarit,2017-02-01,16.3
+Nayarit,2017-03-01,16.23
+Nayarit,2017-04-01,16.26
+Nayarit,2017-05-01,16.16
+Nayarit,2017-06-01,16.07
+Nayarit,2017-07-01,16.0
+Nayarit,2017-08-01,16.06
+Nayarit,2017-09-01,16.28
+Nayarit,2017-10-01,16.4
+Nayarit,2017-11-01,16.49
+Nayarit,2017-12-01,16.71
+Nayarit,2018-01-01,17.3
+Nayarit,2018-02-01,17.95
+Nayarit,2018-03-01,18.19
+Nayarit,2018-04-01,18.3
+Nayarit,2018-05-01,18.47
+Nayarit,2018-06-01,18.69
+Nayarit,2018-07-01,19.11
+Nayarit,2018-08-01,19.65
+Nayarit,2018-09-01,19.9
+Nayarit,2018-10-01,20.09
+Nayarit,2018-11-01,20.11
+Nayarit,2018-12-01,20.09
+Nayarit,2019-01-01,19.97
+Nayarit,2019-02-01,20.33
+Nayarit,2019-03-01,20.8
+Nayarit,2019-04-01,20.72
+Nayarit,2019-05-01,20.65
+Nayarit,2019-06-01,20.38
+Nayarit,2019-07-01,20.31
+Nayarit,2019-08-01,20.24
+Nayarit,2019-09-01,20.25
+Nayarit,2019-10-01,20.15
+Nayarit,2019-11-01,20.15
+Nayarit,2019-12-01,20.28
+Nayarit,2020-01-01,20.35
+Nayarit,2020-02-01,20.28
+Nayarit,2020-03-01,19.27
+Nayarit,2020-04-01,16.48
+Nayarit,2020-05-01,17.32
+Nayarit,2020-06-01,18.61
+Nayarit,2020-07-01,19.36
+Nayarit,2020-08-01,19.37
+Nayarit,2020-09-01,19.29
+Nayarit,2020-10-01,19.03
+Nayarit,2020-11-01,18.42
+Nayarit,2020-12-01,18.6
+Nayarit,2021-01-01,19.51
+Nayarit,2021-02-01,20.22
+Nayarit,2021-03-01,20.53
+Nayarit,2021-04-01,20.67
+Nayarit,2021-05-01,20.8
+Nayarit,2021-06-01,20.84
+Nayarit,2021-07-01,20.88
+Nayarit,2021-08-01,20.91
+Nayarit,2021-09-01,20.84
+Nayarit,2021-10-01,20.8
+Nayarit,2021-11-01,20.63
+Nayarit,2021-12-01,20.8
+Nayarit,2022-01-01,21.3
+Nayarit,2022-02-01,21.51
+Nayarit,2022-03-01,21.8
+Nayarit,2022-04-01,22.02
+Nayarit,2022-05-01,22.11
+Nayarit,2022-06-01,22.18
+Nayarit,2022-07-01,22.39
+Nayarit,2022-08-01,22.58
+Nayarit,2022-09-01,22.5
+Nayarit,2022-10-01,22.52
+Nayarit,2022-11-01,22.31
+Nayarit,2022-12-01,22.18
+Nayarit,2023-01-01,22.41
+Nayarit,2023-02-01,22.64
+Nayarit,2023-03-01,22.71
+Nayarit,2023-04-01,22.87
+Nayarit,2023-05-01,22.75
+Nayarit,2023-06-01,22.46
+Nayarit,2023-07-01,22.77
+Nayarit,2023-08-01,23.1
+Nayarit,2023-09-01,23.08
+Nayarit,2023-10-01,23.1
+Nayarit,2023-11-01,23.15
+Nayarit,2023-12-01,22.9
+Nayarit,2024-01-01,23.08
+Nayarit,2024-02-01,23.82
+Nayarit,2024-03-01,24.37
+Nayarit,2024-04-01,24.7
+Nayarit,2024-05-01,24.63
+Nayarit,2024-06-01,24.61
+Nayarit,2024-07-01,25.03
+Nayarit,2024-08-01,25.17
+Nayarit,2024-09-01,24.87
+Nayarit,2024-10-01,24.94
+Nayarit,2024-11-01,25.18
+Nayarit,2024-12-01,25.25
+Nayarit,2025-01-01,25.52
+Nayarit,2025-02-01,25.44
+Nayarit,2025-03-01,24.22
+Nayarit,2025-04-01,24.03
+Nayarit,2025-05-01,24.01
+Nayarit,2025-06-01,23.98
+Nayarit,2025-07-01,23.97
+Nayarit,2025-08-01,23.96
+Nayarit,2025-09-01,24.02
+Nayarit,2025-10-01,24.03
+Nayarit,2025-11-01,24.01
+Nayarit,2025-12-01,24.02
+Nayarit,2026-01-01,24.02
+Nayarit,2026-02-01,23.98
+Nayarit,2026-03-01,24.08
+Nayarit,2026-04-01,24.04
+Nayarit,2026-05-01,23.99
+Nayarit,2026-06-01,23.99
+Nayarit,2026-07-01,23.93
+Nayarit,2026-08-01,23.92
+Nayarit,2026-09-01,23.94
+Nayarit,2026-10-01,23.98
+Nuevo León,2017-01-01,16.28
+Nuevo León,2017-02-01,16.27
+Nuevo León,2017-03-01,16.18
+Nuevo León,2017-04-01,16.18
+Nuevo León,2017-05-01,16.07
+Nuevo León,2017-06-01,15.93
+Nuevo León,2017-07-01,15.89
+Nuevo León,2017-08-01,15.99
+Nuevo León,2017-09-01,16.25
+Nuevo León,2017-10-01,16.41
+Nuevo León,2017-11-01,16.56
+Nuevo León,2017-12-01,16.71
+Nuevo León,2018-01-01,17.15
+Nuevo León,2018-02-01,17.72
+Nuevo León,2018-03-01,17.93
+Nuevo León,2018-04-01,18.0
+Nuevo León,2018-05-01,18.13
+Nuevo León,2018-06-01,18.56
+Nuevo León,2018-07-01,18.87
+Nuevo León,2018-08-01,19.39
+Nuevo León,2018-09-01,19.66
+Nuevo León,2018-10-01,19.85
+Nuevo León,2018-11-01,19.78
+Nuevo León,2018-12-01,19.34
+Nuevo León,2019-01-01,19.08
+Nuevo León,2019-02-01,19.48
+Nuevo León,2019-03-01,20.23
+Nuevo León,2019-04-01,19.82
+Nuevo León,2019-05-01,19.91
+Nuevo León,2019-06-01,19.65
+Nuevo León,2019-07-01,19.76
+Nuevo León,2019-08-01,19.73
+Nuevo León,2019-09-01,19.85
+Nuevo León,2019-10-01,19.81
+Nuevo León,2019-11-01,19.79
+Nuevo León,2019-12-01,19.87
+Nuevo León,2020-01-01,19.97
+Nuevo León,2020-02-01,19.9
+Nuevo León,2020-03-01,18.32
+Nuevo León,2020-04-01,15.94
+Nuevo León,2020-05-01,16.58
+Nuevo León,2020-06-01,17.69
+Nuevo León,2020-07-01,18.79
+Nuevo León,2020-08-01,19.0
+Nuevo León,2020-09-01,19.04
+Nuevo León,2020-10-01,18.93
+Nuevo León,2020-11-01,18.51
+Nuevo León,2020-12-01,18.65
+Nuevo León,2021-01-01,19.49
+Nuevo León,2021-02-01,20.2
+Nuevo León,2021-03-01,20.82
+Nuevo León,2021-04-01,21.0
+Nuevo León,2021-05-01,21.17
+Nuevo León,2021-06-01,21.22
+Nuevo León,2021-07-01,21.29
+Nuevo León,2021-08-01,21.26
+Nuevo León,2021-09-01,21.04
+Nuevo León,2021-10-01,21.07
+Nuevo León,2021-11-01,21.05
+Nuevo León,2021-12-01,21.1
+Nuevo León,2022-01-01,21.55
+Nuevo León,2022-02-01,21.86
+Nuevo León,2022-03-01,22.37
+Nuevo León,2022-04-01,22.66
+Nuevo León,2022-05-01,22.84
+Nuevo León,2022-06-01,23.05
+Nuevo León,2022-07-01,22.84
+Nuevo León,2022-08-01,22.89
+Nuevo León,2022-09-01,22.71
+Nuevo León,2022-10-01,22.91
+Nuevo León,2022-11-01,23.04
+Nuevo León,2022-12-01,22.71
+Nuevo León,2023-01-01,22.88
+Nuevo León,2023-02-01,23.07
+Nuevo León,2023-03-01,23.25
+Nuevo León,2023-04-01,23.51
+Nuevo León,2023-05-01,23.54
+Nuevo León,2023-06-01,23.63
+Nuevo León,2023-07-01,23.78
+Nuevo León,2023-08-01,23.99
+Nuevo León,2023-09-01,24.03
+Nuevo León,2023-10-01,23.89
+Nuevo León,2023-11-01,23.54
+Nuevo León,2023-12-01,23.2
+Nuevo León,2024-01-01,23.14
+Nuevo León,2024-02-01,23.65
+Nuevo León,2024-03-01,23.95
+Nuevo León,2024-04-01,24.26
+Nuevo León,2024-05-01,24.51
+Nuevo León,2024-06-01,24.58
+Nuevo León,2024-07-01,24.89
+Nuevo León,2024-08-01,25.02
+Nuevo León,2024-09-01,24.84
+Nuevo León,2024-10-01,24.56
+Nuevo León,2024-11-01,24.48
+Nuevo León,2024-12-01,24.49
+Nuevo León,2025-01-01,24.68
+Nuevo León,2025-02-01,24.77
+Nuevo León,2025-03-01,24.29
+Nuevo León,2025-04-01,23.94
+Nuevo León,2025-05-01,23.84
+Nuevo León,2025-06-01,23.81
+Nuevo León,2025-07-01,23.81
+Nuevo León,2025-08-01,23.8
+Nuevo León,2025-09-01,23.79
+Nuevo León,2025-10-01,23.83
+Nuevo León,2025-11-01,23.86
+Nuevo León,2025-12-01,23.91
+Nuevo León,2026-01-01,23.88
+Nuevo León,2026-02-01,23.86
+Nuevo León,2026-03-01,23.94
+Nuevo León,2026-04-01,24.02
+Nuevo León,2026-05-01,24.01
+Nuevo León,2026-06-01,24.03
+Nuevo León,2026-07-01,24.07
+Nuevo León,2026-08-01,24.08
+Nuevo León,2026-09-01,24.09
+Nuevo León,2026-10-01,24.15
+Oaxaca,2017-01-01,15.86
+Oaxaca,2017-02-01,15.86
+Oaxaca,2017-03-01,15.77
+Oaxaca,2017-04-01,15.8
+Oaxaca,2017-05-01,15.7
+Oaxaca,2017-06-01,15.6
+Oaxaca,2017-07-01,15.52
+Oaxaca,2017-08-01,15.58
+Oaxaca,2017-09-01,15.81
+Oaxaca,2017-10-01,15.93
+Oaxaca,2017-11-01,16.01
+Oaxaca,2017-12-01,16.19
+Oaxaca,2018-01-01,16.76
+Oaxaca,2018-02-01,17.37
+Oaxaca,2018-03-01,17.62
+Oaxaca,2018-04-01,17.76
+Oaxaca,2018-05-01,17.93
+Oaxaca,2018-06-01,18.15
+Oaxaca,2018-07-01,18.53
+Oaxaca,2018-08-01,19.08
+Oaxaca,2018-09-01,19.31
+Oaxaca,2018-10-01,19.52
+Oaxaca,2018-11-01,19.53
+Oaxaca,2018-12-01,19.32
+Oaxaca,2019-01-01,19.1
+Oaxaca,2019-02-01,19.54
+Oaxaca,2019-03-01,20.1
+Oaxaca,2019-04-01,20.13
+Oaxaca,2019-05-01,20.1
+Oaxaca,2019-06-01,20.0
+Oaxaca,2019-07-01,20.07
+Oaxaca,2019-08-01,20.06
+Oaxaca,2019-09-01,20.11
+Oaxaca,2019-10-01,20.09
+Oaxaca,2019-11-01,20.08
+Oaxaca,2019-12-01,20.12
+Oaxaca,2020-01-01,20.14
+Oaxaca,2020-02-01,20.09
+Oaxaca,2020-03-01,18.56
+Oaxaca,2020-04-01,16.17
+Oaxaca,2020-05-01,17.08
+Oaxaca,2020-06-01,18.41
+Oaxaca,2020-07-01,19.32
+Oaxaca,2020-08-01,19.37
+Oaxaca,2020-09-01,19.33
+Oaxaca,2020-10-01,19.3
+Oaxaca,2020-11-01,18.9
+Oaxaca,2020-12-01,19.12
+Oaxaca,2021-01-01,20.07
+Oaxaca,2021-02-01,20.8
+Oaxaca,2021-03-01,21.01
+Oaxaca,2021-04-01,21.07
+Oaxaca,2021-05-01,21.13
+Oaxaca,2021-06-01,21.18
+Oaxaca,2021-07-01,21.31
+Oaxaca,2021-08-01,21.39
+Oaxaca,2021-09-01,21.37
+Oaxaca,2021-10-01,21.3
+Oaxaca,2021-11-01,21.24
+Oaxaca,2021-12-01,21.27
+Oaxaca,2022-01-01,21.64
+Oaxaca,2022-02-01,21.74
+Oaxaca,2022-03-01,22.04
+Oaxaca,2022-04-01,22.17
+Oaxaca,2022-05-01,22.22
+Oaxaca,2022-06-01,22.26
+Oaxaca,2022-07-01,22.41
+Oaxaca,2022-08-01,22.52
+Oaxaca,2022-09-01,22.52
+Oaxaca,2022-10-01,22.67
+Oaxaca,2022-11-01,22.67
+Oaxaca,2022-12-01,22.58
+Oaxaca,2023-01-01,22.78
+Oaxaca,2023-02-01,22.9
+Oaxaca,2023-03-01,22.93
+Oaxaca,2023-04-01,22.94
+Oaxaca,2023-05-01,22.97
+Oaxaca,2023-06-01,22.95
+Oaxaca,2023-07-01,23.04
+Oaxaca,2023-08-01,23.16
+Oaxaca,2023-09-01,23.23
+Oaxaca,2023-10-01,23.28
+Oaxaca,2023-11-01,23.34
+Oaxaca,2023-12-01,23.37
+Oaxaca,2024-01-01,23.48
+Oaxaca,2024-02-01,23.88
+Oaxaca,2024-03-01,24.1
+Oaxaca,2024-04-01,24.29
+Oaxaca,2024-05-01,24.37
+Oaxaca,2024-06-01,24.44
+Oaxaca,2024-07-01,24.62
+Oaxaca,2024-08-01,24.77
+Oaxaca,2024-09-01,24.82
+Oaxaca,2024-10-01,24.83
+Oaxaca,2024-11-01,24.85
+Oaxaca,2024-12-01,24.95
+Oaxaca,2025-01-01,25.16
+Oaxaca,2025-02-01,25.15
+Oaxaca,2025-03-01,24.2
+Oaxaca,2025-04-01,24.06
+Oaxaca,2025-05-01,24.03
+Oaxaca,2025-06-01,24.03
+Oaxaca,2025-07-01,24.03
+Oaxaca,2025-08-01,24.04
+Oaxaca,2025-09-01,24.04
+Oaxaca,2025-10-01,24.04
+Oaxaca,2025-11-01,24.02
+Oaxaca,2025-12-01,24.01
+Oaxaca,2026-01-01,24.0
+Oaxaca,2026-02-01,23.99
+Oaxaca,2026-03-01,24.05
+Oaxaca,2026-04-01,24.06
+Oaxaca,2026-05-01,24.05
+Oaxaca,2026-06-01,24.07
+Oaxaca,2026-07-01,24.08
+Oaxaca,2026-08-01,24.06
+Oaxaca,2026-09-01,24.06
+Oaxaca,2026-10-01,24.05
+Puebla,2017-01-01,15.84
+Puebla,2017-02-01,15.85
+Puebla,2017-03-01,15.77
+Puebla,2017-04-01,15.79
+Puebla,2017-05-01,15.69
+Puebla,2017-06-01,15.58
+Puebla,2017-07-01,15.5
+Puebla,2017-08-01,15.57
+Puebla,2017-09-01,15.79
+Puebla,2017-10-01,15.91
+Puebla,2017-11-01,15.99
+Puebla,2017-12-01,16.12
+Puebla,2018-01-01,16.65
+Puebla,2018-02-01,17.35
+Puebla,2018-03-01,17.58
+Puebla,2018-04-01,17.67
+Puebla,2018-05-01,17.81
+Puebla,2018-06-01,18.03
+Puebla,2018-07-01,18.42
+Puebla,2018-08-01,18.96
+Puebla,2018-09-01,19.21
+Puebla,2018-10-01,19.41
+Puebla,2018-11-01,19.41
+Puebla,2018-12-01,19.18
+Puebla,2019-01-01,18.86
+Puebla,2019-02-01,19.07
+Puebla,2019-03-01,19.6
+Puebla,2019-04-01,19.4
+Puebla,2019-05-01,19.29
+Puebla,2019-06-01,19.16
+Puebla,2019-07-01,19.26
+Puebla,2019-08-01,19.19
+Puebla,2019-09-01,19.29
+Puebla,2019-10-01,19.27
+Puebla,2019-11-01,19.28
+Puebla,2019-12-01,19.37
+Puebla,2020-01-01,19.42
+Puebla,2020-02-01,19.35
+Puebla,2020-03-01,17.67
+Puebla,2020-04-01,14.61
+Puebla,2020-05-01,15.85
+Puebla,2020-06-01,17.34
+Puebla,2020-07-01,18.35
+Puebla,2020-08-01,18.28
+Puebla,2020-09-01,18.18
+Puebla,2020-10-01,18.05
+Puebla,2020-11-01,17.35
+Puebla,2020-12-01,17.59
+Puebla,2021-01-01,18.69
+Puebla,2021-02-01,19.57
+Puebla,2021-03-01,19.86
+Puebla,2021-04-01,19.92
+Puebla,2021-05-01,19.92
+Puebla,2021-06-01,19.94
+Puebla,2021-07-01,20.02
+Puebla,2021-08-01,20.01
+Puebla,2021-09-01,19.88
+Puebla,2021-10-01,19.74
+Puebla,2021-11-01,19.66
+Puebla,2021-12-01,19.86
+Puebla,2022-01-01,20.3
+Puebla,2022-02-01,20.5
+Puebla,2022-03-01,20.92
+Puebla,2022-04-01,21.1
+Puebla,2022-05-01,21.21
+Puebla,2022-06-01,21.24
+Puebla,2022-07-01,21.4
+Puebla,2022-08-01,21.45
+Puebla,2022-09-01,21.29
+Puebla,2022-10-01,21.53
+Puebla,2022-11-01,21.38
+Puebla,2022-12-01,21.13
+Puebla,2023-01-01,21.41
+Puebla,2023-02-01,21.42
+Puebla,2023-03-01,21.47
+Puebla,2023-04-01,21.58
+Puebla,2023-05-01,21.57
+Puebla,2023-06-01,21.62
+Puebla,2023-07-01,21.74
+Puebla,2023-08-01,22.0
+Puebla,2023-09-01,21.97
+Puebla,2023-10-01,21.91
+Puebla,2023-11-01,21.92
+Puebla,2023-12-01,21.82
+Puebla,2024-01-01,22.03
+Puebla,2024-02-01,22.79
+Puebla,2024-03-01,22.95
+Puebla,2024-04-01,23.05
+Puebla,2024-05-01,23.15
+Puebla,2024-06-01,23.25
+Puebla,2024-07-01,23.6
+Puebla,2024-08-01,23.8
+Puebla,2024-09-01,23.66
+Puebla,2024-10-01,23.65
+Puebla,2024-11-01,23.73
+Puebla,2024-12-01,23.75
+Puebla,2025-01-01,24.0
+Puebla,2025-02-01,23.94
+Puebla,2025-03-01,23.68
+Puebla,2025-04-01,23.67
+Puebla,2025-05-01,23.6
+Puebla,2025-06-01,23.56
+Puebla,2025-07-01,23.57
+Puebla,2025-08-01,23.58
+Puebla,2025-09-01,23.6
+Puebla,2025-10-01,23.6
+Puebla,2025-11-01,23.6
+Puebla,2025-12-01,23.59
+Puebla,2026-01-01,23.52
+Puebla,2026-02-01,23.46
+Puebla,2026-03-01,23.62
+Puebla,2026-04-01,23.74
+Puebla,2026-05-01,23.74
+Puebla,2026-06-01,23.73
+Puebla,2026-07-01,23.73
+Puebla,2026-08-01,23.73
+Puebla,2026-09-01,23.72
+Puebla,2026-10-01,23.73
+Querétaro,2017-01-01,16.04
+Querétaro,2017-02-01,16.02
+Querétaro,2017-03-01,15.95
+Querétaro,2017-04-01,15.98
+Querétaro,2017-05-01,15.9
+Querétaro,2017-06-01,15.79
+Querétaro,2017-07-01,15.7
+Querétaro,2017-08-01,15.76
+Querétaro,2017-09-01,15.98
+Querétaro,2017-10-01,16.1
+Querétaro,2017-11-01,16.2
+Querétaro,2017-12-01,16.31
+Querétaro,2018-01-01,16.86
+Querétaro,2018-02-01,17.52
+Querétaro,2018-03-01,17.8
+Querétaro,2018-04-01,17.91
+Querétaro,2018-05-01,18.07
+Querétaro,2018-06-01,18.34
+Querétaro,2018-07-01,18.72
+Querétaro,2018-08-01,19.25
+Querétaro,2018-09-01,19.51
+Querétaro,2018-10-01,19.69
+Querétaro,2018-11-01,19.7
+Querétaro,2018-12-01,19.55
+Querétaro,2019-01-01,19.61
+Querétaro,2019-02-01,19.89
+Querétaro,2019-03-01,20.18
+Querétaro,2019-04-01,20.07
+Querétaro,2019-05-01,19.94
+Querétaro,2019-06-01,19.76
+Querétaro,2019-07-01,19.78
+Querétaro,2019-08-01,19.71
+Querétaro,2019-09-01,19.73
+Querétaro,2019-10-01,19.69
+Querétaro,2019-11-01,19.7
+Querétaro,2019-12-01,19.79
+Querétaro,2020-01-01,19.84
+Querétaro,2020-02-01,19.73
+Querétaro,2020-03-01,17.93
+Querétaro,2020-04-01,14.82
+Querétaro,2020-05-01,16.13
+Querétaro,2020-06-01,17.62
+Querétaro,2020-07-01,18.69
+Querétaro,2020-08-01,18.64
+Querétaro,2020-09-01,18.5
+Querétaro,2020-10-01,18.26
+Querétaro,2020-11-01,17.3
+Querétaro,2020-12-01,17.58
+Querétaro,2021-01-01,18.72
+Querétaro,2021-02-01,19.62
+Querétaro,2021-03-01,19.83
+Querétaro,2021-04-01,19.86
+Querétaro,2021-05-01,19.91
+Querétaro,2021-06-01,19.94
+Querétaro,2021-07-01,19.99
+Querétaro,2021-08-01,19.91
+Querétaro,2021-09-01,19.84
+Querétaro,2021-10-01,19.66
+Querétaro,2021-11-01,19.57
+Querétaro,2021-12-01,19.79
+Querétaro,2022-01-01,20.25
+Querétaro,2022-02-01,20.44
+Querétaro,2022-03-01,20.93
+Querétaro,2022-04-01,21.18
+Querétaro,2022-05-01,21.34
+Querétaro,2022-06-01,21.45
+Querétaro,2022-07-01,21.51
+Querétaro,2022-08-01,21.51
+Querétaro,2022-09-01,21.29
+Querétaro,2022-10-01,21.42
+Querétaro,2022-11-01,21.2
+Querétaro,2022-12-01,20.89
+Querétaro,2023-01-01,21.18
+Querétaro,2023-02-01,21.09
+Querétaro,2023-03-01,21.11
+Querétaro,2023-04-01,21.22
+Querétaro,2023-05-01,21.28
+Querétaro,2023-06-01,21.44
+Querétaro,2023-07-01,21.63
+Querétaro,2023-08-01,21.88
+Querétaro,2023-09-01,21.85
+Querétaro,2023-10-01,21.83
+Querétaro,2023-11-01,21.83
+Querétaro,2023-12-01,21.75
+Querétaro,2024-01-01,21.92
+Querétaro,2024-02-01,22.54
+Querétaro,2024-03-01,22.77
+Querétaro,2024-04-01,22.91
+Querétaro,2024-05-01,23.03
+Querétaro,2024-06-01,23.19
+Querétaro,2024-07-01,23.59
+Querétaro,2024-08-01,23.81
+Querétaro,2024-09-01,23.66
+Querétaro,2024-10-01,23.62
+Querétaro,2024-11-01,23.7
+Querétaro,2024-12-01,23.71
+Querétaro,2025-01-01,23.98
+Querétaro,2025-02-01,23.95
+Querétaro,2025-03-01,23.67
+Querétaro,2025-04-01,23.62
+Querétaro,2025-05-01,23.56
+Querétaro,2025-06-01,23.53
+Querétaro,2025-07-01,23.5
+Querétaro,2025-08-01,23.52
+Querétaro,2025-09-01,23.55
+Querétaro,2025-10-01,23.59
+Querétaro,2025-11-01,23.6
+Querétaro,2025-12-01,23.57
+Querétaro,2026-01-01,23.55
+Querétaro,2026-02-01,23.53
+Querétaro,2026-03-01,23.62
+Querétaro,2026-04-01,23.7
+Querétaro,2026-05-01,23.72
+Querétaro,2026-06-01,23.72
+Querétaro,2026-07-01,23.71
+Querétaro,2026-08-01,23.71
+Querétaro,2026-09-01,23.7
+Querétaro,2026-10-01,23.75
+Quintana Roo,2017-01-01,15.89
+Quintana Roo,2017-02-01,15.87
+Quintana Roo,2017-03-01,15.79
+Quintana Roo,2017-04-01,15.81
+Quintana Roo,2017-05-01,15.72
+Quintana Roo,2017-06-01,15.62
+Quintana Roo,2017-07-01,15.55
+Quintana Roo,2017-08-01,15.62
+Quintana Roo,2017-09-01,15.84
+Quintana Roo,2017-10-01,15.97
+Quintana Roo,2017-11-01,16.04
+Quintana Roo,2017-12-01,16.2
+Quintana Roo,2018-01-01,16.74
+Quintana Roo,2018-02-01,17.23
+Quintana Roo,2018-03-01,17.41
+Quintana Roo,2018-04-01,17.47
+Quintana Roo,2018-05-01,17.63
+Quintana Roo,2018-06-01,17.87
+Quintana Roo,2018-07-01,18.28
+Quintana Roo,2018-08-01,18.99
+Quintana Roo,2018-09-01,19.33
+Quintana Roo,2018-10-01,19.48
+Quintana Roo,2018-11-01,19.46
+Quintana Roo,2018-12-01,19.11
+Quintana Roo,2019-01-01,18.84
+Quintana Roo,2019-02-01,19.55
+Quintana Roo,2019-03-01,20.07
+Quintana Roo,2019-04-01,19.67
+Quintana Roo,2019-05-01,19.57
+Quintana Roo,2019-06-01,19.41
+Quintana Roo,2019-07-01,19.63
+Quintana Roo,2019-08-01,19.63
+Quintana Roo,2019-09-01,19.77
+Quintana Roo,2019-10-01,19.66
+Quintana Roo,2019-11-01,19.66
+Quintana Roo,2019-12-01,19.85
+Quintana Roo,2020-01-01,19.97
+Quintana Roo,2020-02-01,19.84
+Quintana Roo,2020-03-01,18.38
+Quintana Roo,2020-04-01,16.16
+Quintana Roo,2020-05-01,16.89
+Quintana Roo,2020-06-01,18.43
+Quintana Roo,2020-07-01,19.29
+Quintana Roo,2020-08-01,19.38
+Quintana Roo,2020-09-01,19.52
+Quintana Roo,2020-10-01,19.57
+Quintana Roo,2020-11-01,19.01
+Quintana Roo,2020-12-01,19.2
+Quintana Roo,2021-01-01,20.08
+Quintana Roo,2021-02-01,20.81
+Quintana Roo,2021-03-01,21.0
+Quintana Roo,2021-04-01,21.1
+Quintana Roo,2021-05-01,21.17
+Quintana Roo,2021-06-01,21.18
+Quintana Roo,2021-07-01,21.22
+Quintana Roo,2021-08-01,21.31
+Quintana Roo,2021-09-01,21.3
+Quintana Roo,2021-10-01,21.31
+Quintana Roo,2021-11-01,21.21
+Quintana Roo,2021-12-01,21.34
+Quintana Roo,2022-01-01,21.66
+Quintana Roo,2022-02-01,22.02
+Quintana Roo,2022-03-01,22.38
+Quintana Roo,2022-04-01,22.51
+Quintana Roo,2022-05-01,22.68
+Quintana Roo,2022-06-01,22.77
+Quintana Roo,2022-07-01,22.91
+Quintana Roo,2022-08-01,23.03
+Quintana Roo,2022-09-01,22.95
+Quintana Roo,2022-10-01,23.17
+Quintana Roo,2022-11-01,23.11
+Quintana Roo,2022-12-01,22.92
+Quintana Roo,2023-01-01,23.15
+Quintana Roo,2023-02-01,23.27
+Quintana Roo,2023-03-01,23.36
+Quintana Roo,2023-04-01,23.47
+Quintana Roo,2023-05-01,23.47
+Quintana Roo,2023-06-01,23.55
+Quintana Roo,2023-07-01,23.6
+Quintana Roo,2023-08-01,23.7
+Quintana Roo,2023-09-01,23.75
+Quintana Roo,2023-10-01,23.76
+Quintana Roo,2023-11-01,23.69
+Quintana Roo,2023-12-01,23.61
+Quintana Roo,2024-01-01,23.76
+Quintana Roo,2024-02-01,24.44
+Quintana Roo,2024-03-01,24.59
+Quintana Roo,2024-04-01,24.96
+Quintana Roo,2024-05-01,25.09
+Quintana Roo,2024-06-01,25.02
+Quintana Roo,2024-07-01,25.09
+Quintana Roo,2024-08-01,25.23
+Quintana Roo,2024-09-01,25.22
+Quintana Roo,2024-10-01,25.15
+Quintana Roo,2024-11-01,25.07
+Quintana Roo,2024-12-01,25.11
+Quintana Roo,2025-01-01,25.55
+Quintana Roo,2025-02-01,25.59
+Quintana Roo,2025-03-01,24.86
+Quintana Roo,2025-04-01,24.59
+Quintana Roo,2025-05-01,24.19
+Quintana Roo,2025-06-01,24.39
+Quintana Roo,2025-07-01,24.69
+Quintana Roo,2025-08-01,24.59
+Quintana Roo,2025-09-01,24.83
+Quintana Roo,2025-10-01,24.69
+Quintana Roo,2025-11-01,24.73
+Quintana Roo,2025-12-01,24.81
+Quintana Roo,2026-01-01,24.69
+Quintana Roo,2026-02-01,24.61
+Quintana Roo,2026-03-01,24.73
+Quintana Roo,2026-04-01,24.84
+Quintana Roo,2026-05-01,24.84
+Quintana Roo,2026-06-01,25.01
+Quintana Roo,2026-07-01,25.13
+Quintana Roo,2026-08-01,25.13
+Quintana Roo,2026-09-01,25.1
+Quintana Roo,2026-10-01,25.13
+San Luis Potosí,2017-01-01,15.85
+San Luis Potosí,2017-02-01,15.84
+San Luis Potosí,2017-03-01,15.76
+San Luis Potosí,2017-04-01,15.78
+San Luis Potosí,2017-05-01,15.69
+San Luis Potosí,2017-06-01,15.59
+San Luis Potosí,2017-07-01,15.5
+San Luis Potosí,2017-08-01,15.58
+San Luis Potosí,2017-09-01,15.8
+San Luis Potosí,2017-10-01,15.93
+San Luis Potosí,2017-11-01,16.01
+San Luis Potosí,2017-12-01,16.2
+San Luis Potosí,2018-01-01,16.85
+San Luis Potosí,2018-02-01,17.57
+San Luis Potosí,2018-03-01,17.8
+San Luis Potosí,2018-04-01,17.87
+San Luis Potosí,2018-05-01,18.02
+San Luis Potosí,2018-06-01,18.25
+San Luis Potosí,2018-07-01,18.56
+San Luis Potosí,2018-08-01,19.04
+San Luis Potosí,2018-09-01,19.3
+San Luis Potosí,2018-10-01,19.52
+San Luis Potosí,2018-11-01,19.46
+San Luis Potosí,2018-12-01,19.18
+San Luis Potosí,2019-01-01,18.94
+San Luis Potosí,2019-02-01,19.36
+San Luis Potosí,2019-03-01,19.78
+San Luis Potosí,2019-04-01,19.52
+San Luis Potosí,2019-05-01,19.48
+San Luis Potosí,2019-06-01,19.33
+San Luis Potosí,2019-07-01,19.31
+San Luis Potosí,2019-08-01,19.21
+San Luis Potosí,2019-09-01,19.36
+San Luis Potosí,2019-10-01,19.35
+San Luis Potosí,2019-11-01,19.38
+San Luis Potosí,2019-12-01,19.5
+San Luis Potosí,2020-01-01,19.59
+San Luis Potosí,2020-02-01,19.5
+San Luis Potosí,2020-03-01,17.52
+San Luis Potosí,2020-04-01,14.58
+San Luis Potosí,2020-05-01,16.27
+San Luis Potosí,2020-06-01,17.75
+San Luis Potosí,2020-07-01,18.52
+San Luis Potosí,2020-08-01,18.45
+San Luis Potosí,2020-09-01,18.42
+San Luis Potosí,2020-10-01,18.36
+San Luis Potosí,2020-11-01,17.71
+San Luis Potosí,2020-12-01,18.07
+San Luis Potosí,2021-01-01,19.14
+San Luis Potosí,2021-02-01,19.92
+San Luis Potosí,2021-03-01,20.14
+San Luis Potosí,2021-04-01,20.27
+San Luis Potosí,2021-05-01,20.42
+San Luis Potosí,2021-06-01,20.48
+San Luis Potosí,2021-07-01,20.49
+San Luis Potosí,2021-08-01,20.54
+San Luis Potosí,2021-09-01,20.56
+San Luis Potosí,2021-10-01,20.57
+San Luis Potosí,2021-11-01,20.56
+San Luis Potosí,2021-12-01,20.69
+San Luis Potosí,2022-01-01,21.08
+San Luis Potosí,2022-02-01,21.26
+San Luis Potosí,2022-03-01,21.6
+San Luis Potosí,2022-04-01,21.79
+San Luis Potosí,2022-05-01,21.94
+San Luis Potosí,2022-06-01,22.03
+San Luis Potosí,2022-07-01,22.07
+San Luis Potosí,2022-08-01,22.13
+San Luis Potosí,2022-09-01,22.08
+San Luis Potosí,2022-10-01,22.27
+San Luis Potosí,2022-11-01,22.07
+San Luis Potosí,2022-12-01,21.97
+San Luis Potosí,2023-01-01,22.2
+San Luis Potosí,2023-02-01,22.21
+San Luis Potosí,2023-03-01,22.31
+San Luis Potosí,2023-04-01,22.32
+San Luis Potosí,2023-05-01,22.29
+San Luis Potosí,2023-06-01,22.42
+San Luis Potosí,2023-07-01,22.37
+San Luis Potosí,2023-08-01,22.44
+San Luis Potosí,2023-09-01,22.49
+San Luis Potosí,2023-10-01,22.54
+San Luis Potosí,2023-11-01,22.5
+San Luis Potosí,2023-12-01,22.47
+San Luis Potosí,2024-01-01,22.65
+San Luis Potosí,2024-02-01,23.32
+San Luis Potosí,2024-03-01,23.55
+San Luis Potosí,2024-04-01,23.73
+San Luis Potosí,2024-05-01,23.8
+San Luis Potosí,2024-06-01,23.88
+San Luis Potosí,2024-07-01,24.12
+San Luis Potosí,2024-08-01,24.27
+San Luis Potosí,2024-09-01,24.26
+San Luis Potosí,2024-10-01,24.36
+San Luis Potosí,2024-11-01,24.43
+San Luis Potosí,2024-12-01,24.43
+San Luis Potosí,2025-01-01,24.71
+San Luis Potosí,2025-02-01,24.7
+San Luis Potosí,2025-03-01,24.1
+San Luis Potosí,2025-04-01,23.98
+San Luis Potosí,2025-05-01,23.96
+San Luis Potosí,2025-06-01,23.94
+San Luis Potosí,2025-07-01,23.93
+San Luis Potosí,2025-08-01,23.93
+San Luis Potosí,2025-09-01,23.92
+San Luis Potosí,2025-10-01,23.92
+San Luis Potosí,2025-11-01,23.93
+San Luis Potosí,2025-12-01,23.93
+San Luis Potosí,2026-01-01,23.92
+San Luis Potosí,2026-02-01,23.91
+San Luis Potosí,2026-03-01,23.94
+San Luis Potosí,2026-04-01,23.95
+San Luis Potosí,2026-05-01,23.94
+San Luis Potosí,2026-06-01,23.94
+San Luis Potosí,2026-07-01,23.94
+San Luis Potosí,2026-08-01,23.95
+San Luis Potosí,2026-09-01,23.96
+San Luis Potosí,2026-10-01,23.96
+Sinaloa,2017-01-01,16.13
+Sinaloa,2017-02-01,16.11
+Sinaloa,2017-03-01,16.02
+Sinaloa,2017-04-01,16.04
+Sinaloa,2017-05-01,15.95
+Sinaloa,2017-06-01,15.85
+Sinaloa,2017-07-01,15.77
+Sinaloa,2017-08-01,15.85
+Sinaloa,2017-09-01,16.07
+Sinaloa,2017-10-01,16.2
+Sinaloa,2017-11-01,16.34
+Sinaloa,2017-12-01,16.53
+Sinaloa,2018-01-01,17.08
+Sinaloa,2018-02-01,17.64
+Sinaloa,2018-03-01,17.89
+Sinaloa,2018-04-01,18.06
+Sinaloa,2018-05-01,18.26
+Sinaloa,2018-06-01,18.51
+Sinaloa,2018-07-01,18.91
+Sinaloa,2018-08-01,19.47
+Sinaloa,2018-09-01,19.72
+Sinaloa,2018-10-01,19.91
+Sinaloa,2018-11-01,19.94
+Sinaloa,2018-12-01,19.84
+Sinaloa,2019-01-01,19.58
+Sinaloa,2019-02-01,19.84
+Sinaloa,2019-03-01,20.21
+Sinaloa,2019-04-01,20.03
+Sinaloa,2019-05-01,19.96
+Sinaloa,2019-06-01,19.83
+Sinaloa,2019-07-01,19.93
+Sinaloa,2019-08-01,19.83
+Sinaloa,2019-09-01,19.85
+Sinaloa,2019-10-01,19.79
+Sinaloa,2019-11-01,19.77
+Sinaloa,2019-12-01,19.86
+Sinaloa,2020-01-01,19.95
+Sinaloa,2020-02-01,19.85
+Sinaloa,2020-03-01,17.9
+Sinaloa,2020-04-01,15.7
+Sinaloa,2020-05-01,17.37
+Sinaloa,2020-06-01,18.61
+Sinaloa,2020-07-01,19.4
+Sinaloa,2020-08-01,19.28
+Sinaloa,2020-09-01,19.21
+Sinaloa,2020-10-01,19.07
+Sinaloa,2020-11-01,18.28
+Sinaloa,2020-12-01,18.26
+Sinaloa,2021-01-01,19.16
+Sinaloa,2021-02-01,19.66
+Sinaloa,2021-03-01,20.38
+Sinaloa,2021-04-01,20.63
+Sinaloa,2021-05-01,20.66
+Sinaloa,2021-06-01,20.72
+Sinaloa,2021-07-01,20.54
+Sinaloa,2021-08-01,20.5
+Sinaloa,2021-09-01,20.51
+Sinaloa,2021-10-01,20.48
+Sinaloa,2021-11-01,20.53
+Sinaloa,2021-12-01,20.6
+Sinaloa,2022-01-01,20.97
+Sinaloa,2022-02-01,21.31
+Sinaloa,2022-03-01,21.84
+Sinaloa,2022-04-01,22.11
+Sinaloa,2022-05-01,22.08
+Sinaloa,2022-06-01,21.86
+Sinaloa,2022-07-01,22.26
+Sinaloa,2022-08-01,22.49
+Sinaloa,2022-09-01,22.48
+Sinaloa,2022-10-01,22.66
+Sinaloa,2022-11-01,22.48
+Sinaloa,2022-12-01,22.15
+Sinaloa,2023-01-01,22.3
+Sinaloa,2023-02-01,22.36
+Sinaloa,2023-03-01,22.17
+Sinaloa,2023-04-01,22.38
+Sinaloa,2023-05-01,22.47
+Sinaloa,2023-06-01,22.52
+Sinaloa,2023-07-01,22.54
+Sinaloa,2023-08-01,22.96
+Sinaloa,2023-09-01,23.01
+Sinaloa,2023-10-01,22.97
+Sinaloa,2023-11-01,22.74
+Sinaloa,2023-12-01,22.43
+Sinaloa,2024-01-01,22.85
+Sinaloa,2024-02-01,23.42
+Sinaloa,2024-03-01,23.77
+Sinaloa,2024-04-01,24.08
+Sinaloa,2024-05-01,24.36
+Sinaloa,2024-06-01,24.44
+Sinaloa,2024-07-01,24.77
+Sinaloa,2024-08-01,24.86
+Sinaloa,2024-09-01,24.85
+Sinaloa,2024-10-01,24.65
+Sinaloa,2024-11-01,24.54
+Sinaloa,2024-12-01,24.74
+Sinaloa,2025-01-01,24.95
+Sinaloa,2025-02-01,24.87
+Sinaloa,2025-03-01,23.95
+Sinaloa,2025-04-01,23.88
+Sinaloa,2025-05-01,23.88
+Sinaloa,2025-06-01,23.86
+Sinaloa,2025-07-01,23.86
+Sinaloa,2025-08-01,23.87
+Sinaloa,2025-09-01,23.93
+Sinaloa,2025-10-01,23.98
+Sinaloa,2025-11-01,23.97
+Sinaloa,2025-12-01,23.98
+Sinaloa,2026-01-01,23.95
+Sinaloa,2026-02-01,23.9
+Sinaloa,2026-03-01,23.94
+Sinaloa,2026-04-01,23.97
+Sinaloa,2026-05-01,23.95
+Sinaloa,2026-06-01,23.96
+Sinaloa,2026-07-01,23.95
+Sinaloa,2026-08-01,23.92
+Sinaloa,2026-09-01,23.94
+Sinaloa,2026-10-01,24.0
+Sonora,2017-01-01,16.11
+Sonora,2017-02-01,16.13
+Sonora,2017-03-01,15.77
+Sonora,2017-04-01,15.68
+Sonora,2017-05-01,15.6
+Sonora,2017-06-01,15.49
+Sonora,2017-07-01,15.39
+Sonora,2017-08-01,15.41
+Sonora,2017-09-01,15.64
+Sonora,2017-10-01,15.78
+Sonora,2017-11-01,15.92
+Sonora,2017-12-01,16.05
+Sonora,2018-01-01,16.43
+Sonora,2018-02-01,16.98
+Sonora,2018-03-01,17.22
+Sonora,2018-04-01,17.34
+Sonora,2018-05-01,17.53
+Sonora,2018-06-01,17.8
+Sonora,2018-07-01,18.19
+Sonora,2018-08-01,18.71
+Sonora,2018-09-01,18.94
+Sonora,2018-10-01,19.13
+Sonora,2018-11-01,19.13
+Sonora,2018-12-01,18.99
+Sonora,2019-01-01,18.56
+Sonora,2019-02-01,18.88
+Sonora,2019-03-01,19.35
+Sonora,2019-04-01,19.24
+Sonora,2019-05-01,19.1
+Sonora,2019-06-01,19.0
+Sonora,2019-07-01,19.04
+Sonora,2019-08-01,18.86
+Sonora,2019-09-01,18.74
+Sonora,2019-10-01,18.82
+Sonora,2019-11-01,18.89
+Sonora,2019-12-01,18.93
+Sonora,2020-01-01,18.92
+Sonora,2020-02-01,18.97
+Sonora,2020-03-01,17.85
+Sonora,2020-04-01,15.46
+Sonora,2020-05-01,16.83
+Sonora,2020-06-01,18.32
+Sonora,2020-07-01,19.15
+Sonora,2020-08-01,19.14
+Sonora,2020-09-01,18.96
+Sonora,2020-10-01,18.85
+Sonora,2020-11-01,18.06
+Sonora,2020-12-01,18.12
+Sonora,2021-01-01,18.94
+Sonora,2021-02-01,19.72
+Sonora,2021-03-01,20.07
+Sonora,2021-04-01,20.19
+Sonora,2021-05-01,20.21
+Sonora,2021-06-01,20.21
+Sonora,2021-07-01,20.1
+Sonora,2021-08-01,20.0
+Sonora,2021-09-01,19.87
+Sonora,2021-10-01,19.83
+Sonora,2021-11-01,19.94
+Sonora,2021-12-01,20.0
+Sonora,2022-01-01,20.31
+Sonora,2022-02-01,20.68
+Sonora,2022-03-01,21.01
+Sonora,2022-04-01,21.37
+Sonora,2022-05-01,21.28
+Sonora,2022-06-01,21.25
+Sonora,2022-07-01,21.5
+Sonora,2022-08-01,21.7
+Sonora,2022-09-01,21.73
+Sonora,2022-10-01,21.77
+Sonora,2022-11-01,21.7
+Sonora,2022-12-01,21.41
+Sonora,2023-01-01,21.59
+Sonora,2023-02-01,21.64
+Sonora,2023-03-01,21.49
+Sonora,2023-04-01,21.43
+Sonora,2023-05-01,21.51
+Sonora,2023-06-01,21.74
+Sonora,2023-07-01,22.03
+Sonora,2023-08-01,22.48
+Sonora,2023-09-01,22.54
+Sonora,2023-10-01,22.56
+Sonora,2023-11-01,22.37
+Sonora,2023-12-01,22.1
+Sonora,2024-01-01,21.96
+Sonora,2024-02-01,22.84
+Sonora,2024-03-01,23.27
+Sonora,2024-04-01,23.51
+Sonora,2024-05-01,23.41
+Sonora,2024-06-01,23.49
+Sonora,2024-07-01,24.08
+Sonora,2024-08-01,24.26
+Sonora,2024-09-01,24.06
+Sonora,2024-10-01,23.84
+Sonora,2024-11-01,23.49
+Sonora,2024-12-01,23.76
+Sonora,2025-01-01,24.01
+Sonora,2025-02-01,24.12
+Sonora,2025-03-01,23.37
+Sonora,2025-04-01,23.23
+Sonora,2025-05-01,23.15
+Sonora,2025-06-01,23.11
+Sonora,2025-07-01,23.12
+Sonora,2025-08-01,23.12
+Sonora,2025-09-01,23.11
+Sonora,2025-10-01,23.1
+Sonora,2025-11-01,23.09
+Sonora,2025-12-01,23.09
+Sonora,2026-01-01,23.08
+Sonora,2026-02-01,23.05
+Sonora,2026-03-01,23.1
+Sonora,2026-04-01,23.18
+Sonora,2026-05-01,23.21
+Sonora,2026-06-01,23.2
+Sonora,2026-07-01,23.19
+Sonora,2026-08-01,23.21
+Sonora,2026-09-01,23.21
+Sonora,2026-10-01,23.21
+Tabasco,2017-01-01,15.57
+Tabasco,2017-02-01,15.56
+Tabasco,2017-03-01,15.5
+Tabasco,2017-04-01,15.52
+Tabasco,2017-05-01,15.43
+Tabasco,2017-06-01,15.33
+Tabasco,2017-07-01,15.25
+Tabasco,2017-08-01,15.32
+Tabasco,2017-09-01,15.55
+Tabasco,2017-10-01,15.66
+Tabasco,2017-11-01,15.74
+Tabasco,2017-12-01,15.86
+Tabasco,2018-01-01,16.41
+Tabasco,2018-02-01,17.04
+Tabasco,2018-03-01,17.3
+Tabasco,2018-04-01,17.42
+Tabasco,2018-05-01,17.51
+Tabasco,2018-06-01,17.79
+Tabasco,2018-07-01,18.14
+Tabasco,2018-08-01,18.62
+Tabasco,2018-09-01,18.81
+Tabasco,2018-10-01,18.96
+Tabasco,2018-11-01,18.92
+Tabasco,2018-12-01,18.66
+Tabasco,2019-01-01,18.16
+Tabasco,2019-02-01,18.2
+Tabasco,2019-03-01,18.87
+Tabasco,2019-04-01,18.73
+Tabasco,2019-05-01,18.62
+Tabasco,2019-06-01,18.42
+Tabasco,2019-07-01,18.46
+Tabasco,2019-08-01,18.37
+Tabasco,2019-09-01,18.46
+Tabasco,2019-10-01,18.39
+Tabasco,2019-11-01,18.36
+Tabasco,2019-12-01,18.51
+Tabasco,2020-01-01,18.62
+Tabasco,2020-02-01,18.56
+Tabasco,2020-03-01,17.79
+Tabasco,2020-04-01,15.08
+Tabasco,2020-05-01,15.72
+Tabasco,2020-06-01,17.02
+Tabasco,2020-07-01,18.04
+Tabasco,2020-08-01,18.1
+Tabasco,2020-09-01,18.11
+Tabasco,2020-10-01,17.92
+Tabasco,2020-11-01,17.45
+Tabasco,2020-12-01,17.54
+Tabasco,2021-01-01,18.62
+Tabasco,2021-02-01,19.46
+Tabasco,2021-03-01,19.76
+Tabasco,2021-04-01,19.84
+Tabasco,2021-05-01,19.92
+Tabasco,2021-06-01,19.99
+Tabasco,2021-07-01,20.04
+Tabasco,2021-08-01,20.04
+Tabasco,2021-09-01,20.04
+Tabasco,2021-10-01,19.92
+Tabasco,2021-11-01,19.81
+Tabasco,2021-12-01,19.94
+Tabasco,2022-01-01,20.21
+Tabasco,2022-02-01,20.33
+Tabasco,2022-03-01,20.59
+Tabasco,2022-04-01,20.7
+Tabasco,2022-05-01,20.94
+Tabasco,2022-06-01,21.16
+Tabasco,2022-07-01,21.28
+Tabasco,2022-08-01,21.36
+Tabasco,2022-09-01,21.41
+Tabasco,2022-10-01,21.71
+Tabasco,2022-11-01,21.66
+Tabasco,2022-12-01,21.65
+Tabasco,2023-01-01,21.75
+Tabasco,2023-02-01,21.68
+Tabasco,2023-03-01,21.63
+Tabasco,2023-04-01,21.69
+Tabasco,2023-05-01,21.65
+Tabasco,2023-06-01,21.75
+Tabasco,2023-07-01,21.87
+Tabasco,2023-08-01,21.95
+Tabasco,2023-09-01,21.87
+Tabasco,2023-10-01,21.91
+Tabasco,2023-11-01,21.91
+Tabasco,2023-12-01,21.86
+Tabasco,2024-01-01,21.97
+Tabasco,2024-02-01,22.59
+Tabasco,2024-03-01,22.73
+Tabasco,2024-04-01,22.85
+Tabasco,2024-05-01,22.92
+Tabasco,2024-06-01,23.07
+Tabasco,2024-07-01,23.34
+Tabasco,2024-08-01,23.45
+Tabasco,2024-09-01,23.44
+Tabasco,2024-10-01,23.41
+Tabasco,2024-11-01,23.37
+Tabasco,2024-12-01,23.43
+Tabasco,2025-01-01,23.71
+Tabasco,2025-02-01,23.74
+Tabasco,2025-03-01,23.78
+Tabasco,2025-04-01,23.78
+Tabasco,2025-05-01,23.68
+Tabasco,2025-06-01,23.68
+Tabasco,2025-07-01,23.72
+Tabasco,2025-08-01,23.71
+Tabasco,2025-09-01,23.71
+Tabasco,2025-10-01,23.73
+Tabasco,2025-11-01,23.69
+Tabasco,2025-12-01,23.69
+Tabasco,2026-01-01,23.68
+Tabasco,2026-02-01,23.67
+Tabasco,2026-03-01,23.74
+Tabasco,2026-04-01,23.77
+Tabasco,2026-05-01,23.82
+Tabasco,2026-06-01,23.83
+Tabasco,2026-07-01,23.83
+Tabasco,2026-08-01,23.82
+Tabasco,2026-09-01,23.82
+Tabasco,2026-10-01,23.82
+Tamaulipas,2017-01-01,15.21
+Tamaulipas,2017-02-01,15.2
+Tamaulipas,2017-03-01,14.14
+Tamaulipas,2017-04-01,13.87
+Tamaulipas,2017-05-01,13.72
+Tamaulipas,2017-06-01,13.51
+Tamaulipas,2017-07-01,13.35
+Tamaulipas,2017-08-01,13.39
+Tamaulipas,2017-09-01,13.56
+Tamaulipas,2017-10-01,13.7
+Tamaulipas,2017-11-01,13.76
+Tamaulipas,2017-12-01,13.92
+Tamaulipas,2018-01-01,14.42
+Tamaulipas,2018-02-01,15.06
+Tamaulipas,2018-03-01,15.28
+Tamaulipas,2018-04-01,15.37
+Tamaulipas,2018-05-01,15.55
+Tamaulipas,2018-06-01,15.78
+Tamaulipas,2018-07-01,16.04
+Tamaulipas,2018-08-01,16.55
+Tamaulipas,2018-09-01,16.89
+Tamaulipas,2018-10-01,17.08
+Tamaulipas,2018-11-01,16.99
+Tamaulipas,2018-12-01,16.58
+Tamaulipas,2019-01-01,16.08
+Tamaulipas,2019-02-01,16.56
+Tamaulipas,2019-03-01,17.02
+Tamaulipas,2019-04-01,16.68
+Tamaulipas,2019-05-01,16.57
+Tamaulipas,2019-06-01,16.3
+Tamaulipas,2019-07-01,16.3
+Tamaulipas,2019-08-01,16.15
+Tamaulipas,2019-09-01,16.31
+Tamaulipas,2019-10-01,16.33
+Tamaulipas,2019-11-01,16.43
+Tamaulipas,2019-12-01,16.53
+Tamaulipas,2020-01-01,16.71
+Tamaulipas,2020-02-01,16.62
+Tamaulipas,2020-03-01,15.32
+Tamaulipas,2020-04-01,13.2
+Tamaulipas,2020-05-01,13.88
+Tamaulipas,2020-06-01,15.06
+Tamaulipas,2020-07-01,15.91
+Tamaulipas,2020-08-01,16.05
+Tamaulipas,2020-09-01,16.2
+Tamaulipas,2020-10-01,16.09
+Tamaulipas,2020-11-01,15.7
+Tamaulipas,2020-12-01,15.88
+Tamaulipas,2021-01-01,16.74
+Tamaulipas,2021-02-01,17.41
+Tamaulipas,2021-03-01,17.82
+Tamaulipas,2021-04-01,17.9
+Tamaulipas,2021-05-01,18.06
+Tamaulipas,2021-06-01,17.98
+Tamaulipas,2021-07-01,18.08
+Tamaulipas,2021-08-01,18.27
+Tamaulipas,2021-09-01,18.17
+Tamaulipas,2021-10-01,18.14
+Tamaulipas,2021-11-01,17.96
+Tamaulipas,2021-12-01,18.03
+Tamaulipas,2022-01-01,18.27
+Tamaulipas,2022-02-01,18.37
+Tamaulipas,2022-03-01,18.82
+Tamaulipas,2022-04-01,19.52
+Tamaulipas,2022-05-01,19.25
+Tamaulipas,2022-06-01,19.67
+Tamaulipas,2022-07-01,19.29
+Tamaulipas,2022-08-01,19.27
+Tamaulipas,2022-09-01,19.2
+Tamaulipas,2022-10-01,19.36
+Tamaulipas,2022-11-01,19.36
+Tamaulipas,2022-12-01,19.01
+Tamaulipas,2023-01-01,18.99
+Tamaulipas,2023-02-01,19.05
+Tamaulipas,2023-03-01,19.01
+Tamaulipas,2023-04-01,19.32
+Tamaulipas,2023-05-01,19.48
+Tamaulipas,2023-06-01,19.54
+Tamaulipas,2023-07-01,19.44
+Tamaulipas,2023-08-01,19.71
+Tamaulipas,2023-09-01,19.89
+Tamaulipas,2023-10-01,20.0
+Tamaulipas,2023-11-01,19.94
+Tamaulipas,2023-12-01,19.7
+Tamaulipas,2024-01-01,19.88
+Tamaulipas,2024-02-01,20.69
+Tamaulipas,2024-03-01,20.85
+Tamaulipas,2024-04-01,20.97
+Tamaulipas,2024-05-01,21.15
+Tamaulipas,2024-06-01,21.23
+Tamaulipas,2024-07-01,21.31
+Tamaulipas,2024-08-01,21.52
+Tamaulipas,2024-09-01,21.31
+Tamaulipas,2024-10-01,21.14
+Tamaulipas,2024-11-01,21.35
+Tamaulipas,2024-12-01,21.67
+Tamaulipas,2025-01-01,21.98
+Tamaulipas,2025-02-01,22.07
+Tamaulipas,2025-03-01,21.95
+Tamaulipas,2025-04-01,21.84
+Tamaulipas,2025-05-01,21.76
+Tamaulipas,2025-06-01,21.74
+Tamaulipas,2025-07-01,21.77
+Tamaulipas,2025-08-01,21.72
+Tamaulipas,2025-09-01,21.7
+Tamaulipas,2025-10-01,21.79
+Tamaulipas,2025-11-01,21.85
+Tamaulipas,2025-12-01,21.87
+Tamaulipas,2026-01-01,21.8
+Tamaulipas,2026-02-01,21.77
+Tamaulipas,2026-03-01,21.95
+Tamaulipas,2026-04-01,22.05
+Tamaulipas,2026-05-01,22.01
+Tamaulipas,2026-06-01,22.01
+Tamaulipas,2026-07-01,21.97
+Tamaulipas,2026-08-01,21.95
+Tamaulipas,2026-09-01,21.92
+Tamaulipas,2026-10-01,21.91
+Tlaxcala,2017-01-01,15.78
+Tlaxcala,2017-02-01,15.78
+Tlaxcala,2017-03-01,15.7
+Tlaxcala,2017-04-01,15.72
+Tlaxcala,2017-05-01,15.62
+Tlaxcala,2017-06-01,15.53
+Tlaxcala,2017-07-01,15.45
+Tlaxcala,2017-08-01,15.52
+Tlaxcala,2017-09-01,15.73
+Tlaxcala,2017-10-01,15.86
+Tlaxcala,2017-11-01,15.94
+Tlaxcala,2017-12-01,16.02
+Tlaxcala,2018-01-01,16.58
+Tlaxcala,2018-02-01,17.27
+Tlaxcala,2018-03-01,17.51
+Tlaxcala,2018-04-01,17.59
+Tlaxcala,2018-05-01,17.74
+Tlaxcala,2018-06-01,17.98
+Tlaxcala,2018-07-01,18.38
+Tlaxcala,2018-08-01,18.93
+Tlaxcala,2018-09-01,19.13
+Tlaxcala,2018-10-01,19.32
+Tlaxcala,2018-11-01,19.31
+Tlaxcala,2018-12-01,18.95
+Tlaxcala,2019-01-01,18.57
+Tlaxcala,2019-02-01,19.01
+Tlaxcala,2019-03-01,19.6
+Tlaxcala,2019-04-01,19.4
+Tlaxcala,2019-05-01,19.33
+Tlaxcala,2019-06-01,19.11
+Tlaxcala,2019-07-01,19.18
+Tlaxcala,2019-08-01,19.2
+Tlaxcala,2019-09-01,19.33
+Tlaxcala,2019-10-01,19.31
+Tlaxcala,2019-11-01,19.34
+Tlaxcala,2019-12-01,19.4
+Tlaxcala,2020-01-01,19.46
+Tlaxcala,2020-02-01,19.33
+Tlaxcala,2020-03-01,17.5
+Tlaxcala,2020-04-01,14.53
+Tlaxcala,2020-05-01,15.92
+Tlaxcala,2020-06-01,17.39
+Tlaxcala,2020-07-01,18.32
+Tlaxcala,2020-08-01,18.25
+Tlaxcala,2020-09-01,18.16
+Tlaxcala,2020-10-01,18.06
+Tlaxcala,2020-11-01,17.63
+Tlaxcala,2020-12-01,17.74
+Tlaxcala,2021-01-01,18.8
+Tlaxcala,2021-02-01,19.61
+Tlaxcala,2021-03-01,19.8
+Tlaxcala,2021-04-01,19.81
+Tlaxcala,2021-05-01,19.82
+Tlaxcala,2021-06-01,19.9
+Tlaxcala,2021-07-01,20.01
+Tlaxcala,2021-08-01,19.92
+Tlaxcala,2021-09-01,19.72
+Tlaxcala,2021-10-01,19.62
+Tlaxcala,2021-11-01,19.47
+Tlaxcala,2021-12-01,19.7
+Tlaxcala,2022-01-01,20.13
+Tlaxcala,2022-02-01,20.35
+Tlaxcala,2022-03-01,20.76
+Tlaxcala,2022-04-01,20.96
+Tlaxcala,2022-05-01,21.06
+Tlaxcala,2022-06-01,21.14
+Tlaxcala,2022-07-01,21.33
+Tlaxcala,2022-08-01,21.36
+Tlaxcala,2022-09-01,21.19
+Tlaxcala,2022-10-01,21.39
+Tlaxcala,2022-11-01,21.28
+Tlaxcala,2022-12-01,21.15
+Tlaxcala,2023-01-01,21.41
+Tlaxcala,2023-02-01,21.41
+Tlaxcala,2023-03-01,21.45
+Tlaxcala,2023-04-01,21.6
+Tlaxcala,2023-05-01,21.63
+Tlaxcala,2023-06-01,21.69
+Tlaxcala,2023-07-01,21.79
+Tlaxcala,2023-08-01,21.96
+Tlaxcala,2023-09-01,21.94
+Tlaxcala,2023-10-01,21.87
+Tlaxcala,2023-11-01,21.8
+Tlaxcala,2023-12-01,21.73
+Tlaxcala,2024-01-01,21.98
+Tlaxcala,2024-02-01,22.67
+Tlaxcala,2024-03-01,22.77
+Tlaxcala,2024-04-01,22.88
+Tlaxcala,2024-05-01,22.95
+Tlaxcala,2024-06-01,23.12
+Tlaxcala,2024-07-01,23.45
+Tlaxcala,2024-08-01,23.64
+Tlaxcala,2024-09-01,23.56
+Tlaxcala,2024-10-01,23.6
+Tlaxcala,2024-11-01,23.63
+Tlaxcala,2024-12-01,23.6
+Tlaxcala,2025-01-01,23.88
+Tlaxcala,2025-02-01,23.74
+Tlaxcala,2025-03-01,23.56
+Tlaxcala,2025-04-01,23.52
+Tlaxcala,2025-05-01,23.51
+Tlaxcala,2025-06-01,23.49
+Tlaxcala,2025-07-01,23.51
+Tlaxcala,2025-08-01,23.52
+Tlaxcala,2025-09-01,23.54
+Tlaxcala,2025-10-01,23.54
+Tlaxcala,2025-11-01,23.55
+Tlaxcala,2025-12-01,23.54
+Tlaxcala,2026-01-01,23.51
+Tlaxcala,2026-02-01,23.49
+Tlaxcala,2026-03-01,23.57
+Tlaxcala,2026-04-01,23.62
+Tlaxcala,2026-05-01,23.61
+Tlaxcala,2026-06-01,23.63
+Tlaxcala,2026-07-01,23.63
+Tlaxcala,2026-08-01,23.6
+Tlaxcala,2026-09-01,23.58
+Tlaxcala,2026-10-01,23.59
+Veracruz de Ignacio de la Llave,2017-01-01,15.52
+Veracruz de Ignacio de la Llave,2017-02-01,15.52
+Veracruz de Ignacio de la Llave,2017-03-01,15.44
+Veracruz de Ignacio de la Llave,2017-04-01,15.47
+Veracruz de Ignacio de la Llave,2017-05-01,15.38
+Veracruz de Ignacio de la Llave,2017-06-01,15.28
+Veracruz de Ignacio de la Llave,2017-07-01,15.19
+Veracruz de Ignacio de la Llave,2017-08-01,15.26
+Veracruz de Ignacio de la Llave,2017-09-01,15.48
+Veracruz de Ignacio de la Llave,2017-10-01,15.61
+Veracruz de Ignacio de la Llave,2017-11-01,15.69
+Veracruz de Ignacio de la Llave,2017-12-01,15.84
+Veracruz de Ignacio de la Llave,2018-01-01,16.36
+Veracruz de Ignacio de la Llave,2018-02-01,16.97
+Veracruz de Ignacio de la Llave,2018-03-01,17.2
+Veracruz de Ignacio de la Llave,2018-04-01,17.3
+Veracruz de Ignacio de la Llave,2018-05-01,17.45
+Veracruz de Ignacio de la Llave,2018-06-01,17.67
+Veracruz de Ignacio de la Llave,2018-07-01,18.02
+Veracruz de Ignacio de la Llave,2018-08-01,18.55
+Veracruz de Ignacio de la Llave,2018-09-01,18.79
+Veracruz de Ignacio de la Llave,2018-10-01,18.97
+Veracruz de Ignacio de la Llave,2018-11-01,18.95
+Veracruz de Ignacio de la Llave,2018-12-01,18.65
+Veracruz de Ignacio de la Llave,2019-01-01,18.32
+Veracruz de Ignacio de la Llave,2019-02-01,18.65
+Veracruz de Ignacio de la Llave,2019-03-01,19.17
+Veracruz de Ignacio de la Llave,2019-04-01,19.03
+Veracruz de Ignacio de la Llave,2019-05-01,18.95
+Veracruz de Ignacio de la Llave,2019-06-01,18.83
+Veracruz de Ignacio de la Llave,2019-07-01,18.89
+Veracruz de Ignacio de la Llave,2019-08-01,18.85
+Veracruz de Ignacio de la Llave,2019-09-01,18.91
+Veracruz de Ignacio de la Llave,2019-10-01,18.9
+Veracruz de Ignacio de la Llave,2019-11-01,18.89
+Veracruz de Ignacio de la Llave,2019-12-01,18.99
+Veracruz de Ignacio de la Llave,2020-01-01,19.1
+Veracruz de Ignacio de la Llave,2020-02-01,19.03
+Veracruz de Ignacio de la Llave,2020-03-01,17.43
+Veracruz de Ignacio de la Llave,2020-04-01,14.77
+Veracruz de Ignacio de la Llave,2020-05-01,15.85
+Veracruz de Ignacio de la Llave,2020-06-01,17.22
+Veracruz de Ignacio de la Llave,2020-07-01,18.24
+Veracruz de Ignacio de la Llave,2020-08-01,18.3
+Veracruz de Ignacio de la Llave,2020-09-01,18.3
+Veracruz de Ignacio de la Llave,2020-10-01,18.2
+Veracruz de Ignacio de la Llave,2020-11-01,17.75
+Veracruz de Ignacio de la Llave,2020-12-01,17.9
+Veracruz de Ignacio de la Llave,2021-01-01,18.84
+Veracruz de Ignacio de la Llave,2021-02-01,19.65
+Veracruz de Ignacio de la Llave,2021-03-01,19.98
+Veracruz de Ignacio de la Llave,2021-04-01,20.11
+Veracruz de Ignacio de la Llave,2021-05-01,20.21
+Veracruz de Ignacio de la Llave,2021-06-01,20.23
+Veracruz de Ignacio de la Llave,2021-07-01,20.24
+Veracruz de Ignacio de la Llave,2021-08-01,20.28
+Veracruz de Ignacio de la Llave,2021-09-01,20.32
+Veracruz de Ignacio de la Llave,2021-10-01,20.29
+Veracruz de Ignacio de la Llave,2021-11-01,20.19
+Veracruz de Ignacio de la Llave,2021-12-01,20.34
+Veracruz de Ignacio de la Llave,2022-01-01,20.69
+Veracruz de Ignacio de la Llave,2022-02-01,20.84
+Veracruz de Ignacio de la Llave,2022-03-01,21.07
+Veracruz de Ignacio de la Llave,2022-04-01,21.23
+Veracruz de Ignacio de la Llave,2022-05-01,21.38
+Veracruz de Ignacio de la Llave,2022-06-01,21.44
+Veracruz de Ignacio de la Llave,2022-07-01,21.51
+Veracruz de Ignacio de la Llave,2022-08-01,21.6
+Veracruz de Ignacio de la Llave,2022-09-01,21.53
+Veracruz de Ignacio de la Llave,2022-10-01,21.69
+Veracruz de Ignacio de la Llave,2022-11-01,21.65
+Veracruz de Ignacio de la Llave,2022-12-01,21.54
+Veracruz de Ignacio de la Llave,2023-01-01,21.64
+Veracruz de Ignacio de la Llave,2023-02-01,21.62
+Veracruz de Ignacio de la Llave,2023-03-01,21.64
+Veracruz de Ignacio de la Llave,2023-04-01,21.72
+Veracruz de Ignacio de la Llave,2023-05-01,21.74
+Veracruz de Ignacio de la Llave,2023-06-01,21.81
+Veracruz de Ignacio de la Llave,2023-07-01,21.94
+Veracruz de Ignacio de la Llave,2023-08-01,22.06
+Veracruz de Ignacio de la Llave,2023-09-01,22.11
+Veracruz de Ignacio de la Llave,2023-10-01,22.09
+Veracruz de Ignacio de la Llave,2023-11-01,22.07
+Veracruz de Ignacio de la Llave,2023-12-01,21.99
+Veracruz de Ignacio de la Llave,2024-01-01,22.14
+Veracruz de Ignacio de la Llave,2024-02-01,22.82
+Veracruz de Ignacio de la Llave,2024-03-01,23.07
+Veracruz de Ignacio de la Llave,2024-04-01,23.22
+Veracruz de Ignacio de la Llave,2024-05-01,23.29
+Veracruz de Ignacio de la Llave,2024-06-01,23.37
+Veracruz de Ignacio de la Llave,2024-07-01,23.67
+Veracruz de Ignacio de la Llave,2024-08-01,23.8
+Veracruz de Ignacio de la Llave,2024-09-01,23.8
+Veracruz de Ignacio de la Llave,2024-10-01,23.84
+Veracruz de Ignacio de la Llave,2024-11-01,23.75
+Veracruz de Ignacio de la Llave,2024-12-01,23.73
+Veracruz de Ignacio de la Llave,2025-01-01,24.09
+Veracruz de Ignacio de la Llave,2025-02-01,24.09
+Veracruz de Ignacio de la Llave,2025-03-01,23.8
+Veracruz de Ignacio de la Llave,2025-04-01,23.78
+Veracruz de Ignacio de la Llave,2025-05-01,23.7
+Veracruz de Ignacio de la Llave,2025-06-01,23.71
+Veracruz de Ignacio de la Llave,2025-07-01,23.75
+Veracruz de Ignacio de la Llave,2025-08-01,23.74
+Veracruz de Ignacio de la Llave,2025-09-01,23.74
+Veracruz de Ignacio de la Llave,2025-10-01,23.73
+Veracruz de Ignacio de la Llave,2025-11-01,23.73
+Veracruz de Ignacio de la Llave,2025-12-01,23.76
+Veracruz de Ignacio de la Llave,2026-01-01,23.73
+Veracruz de Ignacio de la Llave,2026-02-01,23.71
+Veracruz de Ignacio de la Llave,2026-03-01,23.76
+Veracruz de Ignacio de la Llave,2026-04-01,23.81
+Veracruz de Ignacio de la Llave,2026-05-01,23.82
+Veracruz de Ignacio de la Llave,2026-06-01,23.82
+Veracruz de Ignacio de la Llave,2026-07-01,23.82
+Veracruz de Ignacio de la Llave,2026-08-01,23.82
+Veracruz de Ignacio de la Llave,2026-09-01,23.81
+Veracruz de Ignacio de la Llave,2026-10-01,23.81
+Yucatán,2017-01-01,15.44
+Yucatán,2017-02-01,15.42
+Yucatán,2017-03-01,15.34
+Yucatán,2017-04-01,15.36
+Yucatán,2017-05-01,15.26
+Yucatán,2017-06-01,15.17
+Yucatán,2017-07-01,15.1
+Yucatán,2017-08-01,15.17
+Yucatán,2017-09-01,15.38
+Yucatán,2017-10-01,15.5
+Yucatán,2017-11-01,15.59
+Yucatán,2017-12-01,15.73
+Yucatán,2018-01-01,16.32
+Yucatán,2018-02-01,16.87
+Yucatán,2018-03-01,17.14
+Yucatán,2018-04-01,17.24
+Yucatán,2018-05-01,17.37
+Yucatán,2018-06-01,17.63
+Yucatán,2018-07-01,18.08
+Yucatán,2018-08-01,18.77
+Yucatán,2018-09-01,19.05
+Yucatán,2018-10-01,19.2
+Yucatán,2018-11-01,19.21
+Yucatán,2018-12-01,18.85
+Yucatán,2019-01-01,18.52
+Yucatán,2019-02-01,19.32
+Yucatán,2019-03-01,19.93
+Yucatán,2019-04-01,19.3
+Yucatán,2019-05-01,19.16
+Yucatán,2019-06-01,19.06
+Yucatán,2019-07-01,19.34
+Yucatán,2019-08-01,19.3
+Yucatán,2019-09-01,19.46
+Yucatán,2019-10-01,19.33
+Yucatán,2019-11-01,19.31
+Yucatán,2019-12-01,19.46
+Yucatán,2020-01-01,19.64
+Yucatán,2020-02-01,19.47
+Yucatán,2020-03-01,17.94
+Yucatán,2020-04-01,15.73
+Yucatán,2020-05-01,16.8
+Yucatán,2020-06-01,18.18
+Yucatán,2020-07-01,18.94
+Yucatán,2020-08-01,18.97
+Yucatán,2020-09-01,19.14
+Yucatán,2020-10-01,19.26
+Yucatán,2020-11-01,18.61
+Yucatán,2020-12-01,18.78
+Yucatán,2021-01-01,19.6
+Yucatán,2021-02-01,20.48
+Yucatán,2021-03-01,20.66
+Yucatán,2021-04-01,20.78
+Yucatán,2021-05-01,20.74
+Yucatán,2021-06-01,20.74
+Yucatán,2021-07-01,20.91
+Yucatán,2021-08-01,21.02
+Yucatán,2021-09-01,20.95
+Yucatán,2021-10-01,20.95
+Yucatán,2021-11-01,20.78
+Yucatán,2021-12-01,21.01
+Yucatán,2022-01-01,21.38
+Yucatán,2022-02-01,21.49
+Yucatán,2022-03-01,21.82
+Yucatán,2022-04-01,21.89
+Yucatán,2022-05-01,22.06
+Yucatán,2022-06-01,22.1
+Yucatán,2022-07-01,22.18
+Yucatán,2022-08-01,22.18
+Yucatán,2022-09-01,22.13
+Yucatán,2022-10-01,22.45
+Yucatán,2022-11-01,22.26
+Yucatán,2022-12-01,21.96
+Yucatán,2023-01-01,22.26
+Yucatán,2023-02-01,22.42
+Yucatán,2023-03-01,22.54
+Yucatán,2023-04-01,22.49
+Yucatán,2023-05-01,22.29
+Yucatán,2023-06-01,22.43
+Yucatán,2023-07-01,22.57
+Yucatán,2023-08-01,22.75
+Yucatán,2023-09-01,22.8
+Yucatán,2023-10-01,22.72
+Yucatán,2023-11-01,22.73
+Yucatán,2023-12-01,22.54
+Yucatán,2024-01-01,22.94
+Yucatán,2024-02-01,23.7
+Yucatán,2024-03-01,23.76
+Yucatán,2024-04-01,24.1
+Yucatán,2024-05-01,24.26
+Yucatán,2024-06-01,24.04
+Yucatán,2024-07-01,23.93
+Yucatán,2024-08-01,24.04
+Yucatán,2024-09-01,24.4
+Yucatán,2024-10-01,24.45
+Yucatán,2024-11-01,24.4
+Yucatán,2024-12-01,24.22
+Yucatán,2025-01-01,24.64
+Yucatán,2025-02-01,24.61
+Yucatán,2025-03-01,24.03
+Yucatán,2025-04-01,23.98
+Yucatán,2025-05-01,23.83
+Yucatán,2025-06-01,23.83
+Yucatán,2025-07-01,23.87
+Yucatán,2025-08-01,23.86
+Yucatán,2025-09-01,23.84
+Yucatán,2025-10-01,23.84
+Yucatán,2025-11-01,23.85
+Yucatán,2025-12-01,23.87
+Yucatán,2026-01-01,23.88
+Yucatán,2026-02-01,23.88
+Yucatán,2026-03-01,23.93
+Yucatán,2026-04-01,23.95
+Yucatán,2026-05-01,23.93
+Yucatán,2026-06-01,24.0
+Yucatán,2026-07-01,24.09
+Yucatán,2026-08-01,24.16
+Yucatán,2026-09-01,24.12
+Yucatán,2026-10-01,24.14
+Zacatecas,2017-01-01,16.19
+Zacatecas,2017-02-01,16.2
+Zacatecas,2017-03-01,16.12
+Zacatecas,2017-04-01,16.14
+Zacatecas,2017-05-01,16.05
+Zacatecas,2017-06-01,15.96
+Zacatecas,2017-07-01,15.87
+Zacatecas,2017-08-01,15.94
+Zacatecas,2017-09-01,16.16
+Zacatecas,2017-10-01,16.29
+Zacatecas,2017-11-01,16.37
+Zacatecas,2017-12-01,16.59
+Zacatecas,2018-01-01,17.28
+Zacatecas,2018-02-01,18.11
+Zacatecas,2018-03-01,18.36
+Zacatecas,2018-04-01,18.46
+Zacatecas,2018-05-01,18.59
+Zacatecas,2018-06-01,18.79
+Zacatecas,2018-07-01,19.15
+Zacatecas,2018-08-01,19.69
+Zacatecas,2018-09-01,19.94
+Zacatecas,2018-10-01,20.12
+Zacatecas,2018-11-01,20.09
+Zacatecas,2018-12-01,19.86
+Zacatecas,2019-01-01,19.64
+Zacatecas,2019-02-01,19.9
+Zacatecas,2019-03-01,20.23
+Zacatecas,2019-04-01,19.94
+Zacatecas,2019-05-01,19.86
+Zacatecas,2019-06-01,19.76
+Zacatecas,2019-07-01,19.78
+Zacatecas,2019-08-01,19.71
+Zacatecas,2019-09-01,19.8
+Zacatecas,2019-10-01,19.75
+Zacatecas,2019-11-01,19.73
+Zacatecas,2019-12-01,19.86
+Zacatecas,2020-01-01,19.96
+Zacatecas,2020-02-01,19.83
+Zacatecas,2020-03-01,18.65
+Zacatecas,2020-04-01,15.9
+Zacatecas,2020-05-01,16.55
+Zacatecas,2020-06-01,17.88
+Zacatecas,2020-07-01,18.92
+Zacatecas,2020-08-01,19.03
+Zacatecas,2020-09-01,19.02
+Zacatecas,2020-10-01,18.88
+Zacatecas,2020-11-01,18.47
+Zacatecas,2020-12-01,18.53
+Zacatecas,2021-01-01,19.29
+Zacatecas,2021-02-01,19.98
+Zacatecas,2021-03-01,20.39
+Zacatecas,2021-04-01,20.56
+Zacatecas,2021-05-01,20.68
+Zacatecas,2021-06-01,20.73
+Zacatecas,2021-07-01,20.83
+Zacatecas,2021-08-01,20.88
+Zacatecas,2021-09-01,20.78
+Zacatecas,2021-10-01,20.73
+Zacatecas,2021-11-01,20.65
+Zacatecas,2021-12-01,20.69
+Zacatecas,2022-01-01,20.98
+Zacatecas,2022-02-01,21.14
+Zacatecas,2022-03-01,21.57
+Zacatecas,2022-04-01,21.95
+Zacatecas,2022-05-01,22.14
+Zacatecas,2022-06-01,22.32
+Zacatecas,2022-07-01,22.43
+Zacatecas,2022-08-01,22.45
+Zacatecas,2022-09-01,22.23
+Zacatecas,2022-10-01,22.24
+Zacatecas,2022-11-01,22.11
+Zacatecas,2022-12-01,21.92
+Zacatecas,2023-01-01,22.05
+Zacatecas,2023-02-01,22.12
+Zacatecas,2023-03-01,22.17
+Zacatecas,2023-04-01,22.24
+Zacatecas,2023-05-01,22.19
+Zacatecas,2023-06-01,22.22
+Zacatecas,2023-07-01,22.37
+Zacatecas,2023-08-01,22.61
+Zacatecas,2023-09-01,22.63
+Zacatecas,2023-10-01,22.57
+Zacatecas,2023-11-01,22.64
+Zacatecas,2023-12-01,22.57
+Zacatecas,2024-01-01,22.68
+Zacatecas,2024-02-01,23.14
+Zacatecas,2024-03-01,23.31
+Zacatecas,2024-04-01,23.51
+Zacatecas,2024-05-01,23.68
+Zacatecas,2024-06-01,23.83
+Zacatecas,2024-07-01,24.17
+Zacatecas,2024-08-01,24.4
+Zacatecas,2024-09-01,24.46
+Zacatecas,2024-10-01,24.55
+Zacatecas,2024-11-01,24.68
+Zacatecas,2024-12-01,24.77
+Zacatecas,2025-01-01,25.03
+Zacatecas,2025-02-01,25.06
+Zacatecas,2025-03-01,24.24
+Zacatecas,2025-04-01,24.02
+Zacatecas,2025-05-01,23.98
+Zacatecas,2025-06-01,23.98
+Zacatecas,2025-07-01,23.98
+Zacatecas,2025-08-01,23.97
+Zacatecas,2025-09-01,23.98
+Zacatecas,2025-10-01,24.0
+Zacatecas,2025-11-01,23.99
+Zacatecas,2025-12-01,24.0
+Zacatecas,2026-01-01,23.98
+Zacatecas,2026-02-01,23.98
+Zacatecas,2026-03-01,23.99
+Zacatecas,2026-04-01,24.0
+Zacatecas,2026-05-01,23.99
+Zacatecas,2026-06-01,23.98
+Zacatecas,2026-07-01,23.98
+Zacatecas,2026-08-01,24.0
+Zacatecas,2026-09-01,24.0
+Zacatecas,2026-10-01,23.98
