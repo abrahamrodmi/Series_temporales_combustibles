@@ -1,7 +1,6 @@
 """
 Servicio web FastAPI: pronóstico de combustibles con ARIMA, SARIMA y HMM.
 
-Ejecutar:  uvicorn main:app --reload
 """
 from contextlib import asynccontextmanager
 from datetime import date
