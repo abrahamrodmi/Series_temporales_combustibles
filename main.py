@@ -9,16 +9,18 @@ from pathlib import Path
 import joblib
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import HTMLResponse
+from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, Field
-from fastapi.staticfiles import StaticFiles
+
 
 from combustible import CombustiblePredictor  # noqa: F401  (necesario para joblib.load)
 
 BASE = Path(__file__).parent
 MODELO = BASE / "predictor.joblib"
-app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
-# slug de la URL -> (columna del modelo, nombre visible)
+
+
+
 COMBUSTIBLES = {
     "regular": ("gasolina_regular", "Gasolina Regular"),
     "premium": ("gasolina_premium", "Gasolina Premium"),
@@ -40,7 +42,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="Pronóstico de combustibles", version="1.0", lifespan=lifespan)
-
+app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
 
 class Consulta(BaseModel):
     precio: float = Field(gt=0, lt=200, description="Precio por litro en pesos")
